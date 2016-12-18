@@ -1,4 +1,4 @@
-`
+----
 Version: 1.6.3
 
 Commands:
@@ -304,4 +304,5 @@ Worlds:
   world_the_end:
     enabled: false
     crossable: false
-`
+
+----
