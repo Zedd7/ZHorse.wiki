@@ -1,4 +1,4 @@
-----
+```
 Version: 1.6.6
 
 # You can use any of the following color flag formats : "&4", <4>, <dark_red>, <DARKRED>.
@@ -248,4 +248,4 @@ Settings command usages:
   language: "<gold>/zh settings language<yellow> value"
   stats: "<gold>/zh settings stats<yellow> displayMode"
   swap: "<gold>/zh settings swap<yellow> horseID1 horseID2"
-----
+```
