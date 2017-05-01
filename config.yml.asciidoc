@@ -1,4 +1,4 @@
-----
+```yaml
 Version: 1.6.6
 
 Commands:
@@ -329,4 +329,4 @@ Worlds:
   world_the_end:
     enabled: false
     crossable: false
-----
+```yaml
