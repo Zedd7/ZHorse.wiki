@@ -1,0 +1,1 @@
+/zhorse command <mandatory parameters> [optional parameters] [-i id] [-t target name] [-a]
