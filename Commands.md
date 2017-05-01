@@ -1,1 +1,26 @@
-/zhorse command <mandatory parameters> [optional parameters] [-i id] [-t target name] [-a]
+**How to use** : `/zhorse <command> <mandatory parameters> [optional parameters] [-i horseID] [-p playerName] [-a]`
+
+| Command | Parameter | Description | Permission |
+| --- | --- | --- | --- |
+| /zh admin | \<option\> \<value1\> [value2] | Manage ZHorse files | zh.admin.* |
+| /zh buy | [horse name] | Buy the horse | zh.buy |
+| /zh claim | [horse name] | Claim the horse and give it a name | zh.claim |
+| /zh free | | Release the horse | zh.free |
+| /zh friend | \<option\> \<value\> [-p] \<player name\> | Manage your friends | zh.friend.* |
+| /zh give | [-p] \<player name\> | Give the horse to another player | zh.give |
+| /zh heal | | Heal the horse | zh.heal |
+| /zh help | [command name] | Display the available commands | zh.help |
+| /zh here | | Teleport the horse to you | zh.here |
+| /zh info | | Display informations about the horse | zh.info |
+| /zh kill | | Kill the horse | zh.kill |
+| /zh list | | Display the list of claimed horses | zh.list |
+| /zh lock | | Protect the horse against theft | zh.lock |
+| /zh protect | | Prevent the horse from being hurt | zh.protect |
+| /zh reload | | Reload all ZHorse's files | zh.reload |
+| /zh rename | [horse name] | Rename the horse | zh.rename |
+| /zh sell | [price] | Put the horse up for sale | zh.sell |
+| /zh settings | \<option\> <value\> | Ajust personal settings | zh.settings.* |
+| /zh share | | Share the horse with other players | zh.share |
+| /zh spawn | [variant] [color] [health] [speed] [...] | Spawn a cutom horse | zh.spawn |
+| /zh tame | | Tame the horse | zh.tame |
+| /zh tp | | Teleport you to the horse | zh.tp |
