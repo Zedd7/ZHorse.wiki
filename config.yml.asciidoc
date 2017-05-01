@@ -329,4 +329,4 @@ Worlds:
   world_the_end:
     enabled: false
     crossable: false
-```yaml
+```
