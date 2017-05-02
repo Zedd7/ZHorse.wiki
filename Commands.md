@@ -1,7 +1,7 @@
 ## Command list
 
-`/zh` is an alias for the command `/zhorse`.  \
-Thus, you can created your own alias for all ZHorse commands by using the file `commands.yml` provided by Bukkit.
+The main ZHorse command is `/zhorse`, for which the alias `/zh` is provided.  \
+You can create your own alias for all ZHorse commands by using the file `commands.yml` provided by Bukkit.
 
 **Legend** : `/zhorse <command> <mandatory parameters> [optional parameters] [-i horseID] [-p playerName] [-a]`
 
