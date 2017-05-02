@@ -44,7 +44,7 @@ Flags that require an argument (`-i` and `-p`) must be separated from their argu
 | &#x2011;i&#160;horseID | The command will target the player's horse whose ID correspond to the one provided in `horseID`, instead of targeting the horse currently mounted by the player. | |
 | &#x2011;p&#160;player | The command will target the horses of the player whose name correspond to the one provided in `player`, instead of the horses of the command sender. | |
 
-## Without command flags
+### Without command flags
 
 If you don't understand how flags work or if don't want to use/remember them, you can just replace them with blanks or player/horse names. ZHorse will then try to automatically convert your command into a valid one in regard to command flags.
 
@@ -55,6 +55,7 @@ However, you cannot replace more than one flag at once (except for the `-a` flag
 | &#x2011;a | A **blank** if the config option `auto-admin` is set to `true` for that command. |
 | &#x2011;i&#160;horseID | The **horse name** or a **blank** if you are not already mounting a horse. The flag will be replaced by the corresponding horse ID. |
 | &#x2011;p&#160;player | The **player name**. The substitution consists only of omitting the flag `-p`. |
+
 
 ## Examples
 
