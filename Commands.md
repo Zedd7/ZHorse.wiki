@@ -1,7 +1,9 @@
-**How to use** : `/zhorse <command> <mandatory parameters> [optional parameters] [-i horseID] [-p playerName] [-a]`
+## Command list
+
+**Legend** : `/zhorse <command> <mandatory parameters> [optional parameters] [-i horseID] [-p playerName] [-a]`
 
 | Command | Parameter | Description | Permission |
-| --- | --- | --- | --- |
+|  :---   |   :---    |    :---     |    :---    |
 | /zh admin | \<option\> \<value1\> [value2] | Manage ZHorse files | zh.admin.* |
 | /zh buy | [horse name] | Buy the horse | zh.buy |
 | /zh claim | [horse name] | Claim the horse and give it a name | zh.claim |
@@ -24,3 +26,13 @@
 | /zh spawn | [variant] [color] [health] [speed] [...] | Spawn a cutom horse | zh.spawn |
 | /zh tame | | Tame the horse | zh.tame |
 | /zh tp | | Teleport you to the horse | zh.tp |
+
+## Advanced use
+
+### With command flags
+
+If you want to use ZHorse in a deeper way, you can make use of command flags in any command, as long as you have the required permission.
+
+| Flag | Description | Permission |
+| :--: |    :--     |    :--    |
+| -a | Enable the admin mode for the command, allowing to override most of ZHorse protections | zh.\<command\>.admin |
