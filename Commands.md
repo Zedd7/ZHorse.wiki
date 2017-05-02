@@ -8,8 +8,8 @@
 | /zh buy | [horse name] | Buy the horse | zh.buy |
 | /zh claim | [horse name] | Claim the horse and give it a name | zh.claim |
 | /zh free | | Release the horse | zh.free |
-| /zh friend | \<option\> \<value\> [-p] \<player name\> | Manage your friends | zh.friend.* |
-| /zh give | [-p] \<player name\> | Give the horse to another player | zh.give |
+| /zh friend | \<option\> \<value\> [-p] \<player\> | Manage your friends | zh.friend.* |
+| /zh give | [-p] \<player\> | Give the horse to another player | zh.give |
 | /zh heal | | Heal the horse | zh.heal |
 | /zh help | [command name] | Display the available commands | zh.help |
 | /zh here | | Teleport the horse to you | zh.here |
@@ -35,4 +35,6 @@ If you want to use ZHorse in a deeper way, you can make use of command flags in 
 
 | Flag | Description | Permission |
 | :--: |    :--     |    :--    |
-| -a | Enable the admin mode for the command, allowing to override most of<br> ZHorse protections (horse ownership, claim limit, horse stats thresholds, etc.) | zh.\<command\>.admin |
+| -a | Enable the admin mode for the command, allowing to override most of ZHorse protections (horse ownership, claim limit, horse stats thresholds, etc.) | zh.\<command\>.admin |
+| -i horseID | d | |
+| -t player | d | |
