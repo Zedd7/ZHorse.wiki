@@ -35,6 +35,6 @@ If you want to use ZHorse in a deeper way, you can make use of command flags in 
 
 | Flag | Description | Permission |
 | :--: |    :--     |    :--    |
-| -a | Enable the admin mode for the command, allowing to override most of ZHorse protections (horse ownership, claim limit, horse stats thresholds, etc.) | zh.\<command\>.admin |
-| -i horseID | d | |
-| -t player | d | |
+| &#x2011;a | Enable the admin mode for the command, allowing to override most of ZHorse protections (horse ownership, claim limit, horse stats thresholds, etc.) | zh.command.admin |
+| &#x2011;i&#160;horseID | d | |
+| &#x2011;t&#160;player | d | |
