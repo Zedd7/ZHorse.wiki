@@ -35,4 +35,4 @@ If you want to use ZHorse in a deeper way, you can make use of command flags in 
 
 | Flag | Description | Permission |
 | :--: |    :--     |    :--    |
-| -a | Enable the admin mode for the command, allowing to override most of ZHorse protections | zh.\<command\>.admin |
+| -a | Enable the admin mode for the command, allowing to override most of ZHorse protections | <nobr>zh.\<command\>.admin</nobr> |
