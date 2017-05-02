@@ -11,7 +11,7 @@ Thus, you can created your own alias for all ZHorse commands by using the file `
 | /zh&#160;buy | [horse name] | Buy the horse | zh.buy |
 | /zh&#160;claim | [horse name] | Claim the horse and give it a name | zh.claim |
 | /zh&#160;free | | Release the horse | zh.free |
-| /zh&#160;friend | \<action\> [\<player\>] | Manage your friends | zh.friend.* |
+| /zh&#160;friend | \<action\> [player] | Manage your friends | zh.friend.* |
 | /zh&#160;give | [&#x2011;p] \<player\> | Give the horse to another player | zh.give |
 | /zh&#160;heal | | Heal the horse | zh.heal |
 | /zh&#160;help | [command name] | Display the available commands | zh.help |
