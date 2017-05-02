@@ -11,7 +11,7 @@ Thus, you can created your own alias for all ZHorse commands by using the file `
 | /zh&#160;buy | [horse name] | Buy the horse | zh.buy |
 | /zh&#160;claim | [horse name] | Claim the horse and give it a name | zh.claim |
 | /zh&#160;free | | Release the horse | zh.free |
-| /zh&#160;friend | \<option\> \<value\> [&#x2011;p] \<player\> | Manage your friends | zh.friend.* |
+| /zh&#160;friend | \<option\> \<value\> \<player\> | Manage your friends | zh.friend.* |
 | /zh&#160;give | [&#x2011;p] \<player\> | Give the horse to another player | zh.give |
 | /zh&#160;heal | | Heal the horse | zh.heal |
 | /zh&#160;help | [command name] | Display the available commands | zh.help |
@@ -26,7 +26,7 @@ Thus, you can created your own alias for all ZHorse commands by using the file `
 | /zh&#160;sell | [price] | Put the horse up for sale | zh.sell |
 | /zh&#160;settings | \<option\> <value\> | Ajust personal settings | zh.settings.* |
 | /zh&#160;share | | Share the horse with other players | zh.share |
-| /zh&#160;spawn | [variant] [color] [health] [speed] [...] | Spawn a cutom horse | zh.spawn |
+| /zh&#160;spawn | [variant] [health] [speed] [...] | Spawn a cutom horse | zh.spawn |
 | /zh&#160;tame | | Tame the horse | zh.tame |
 | /zh&#160;tp | | Teleport you to the horse | zh.tp |
 
