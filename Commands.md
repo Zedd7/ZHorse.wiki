@@ -55,3 +55,18 @@ However, you cannot replace more than one flag at once (except for the `-a` flag
 | &#x2011;a | A **blank** if the config option `auto-admin` is set to `true` for that command. |
 | &#x2011;i&#160;horseID | The **horse name** or a **blank** if you are not already mounting a horse. The flag will be replaced by the corresponding horse ID. |
 | &#x2011;p&#160;player | The **player name**. The substitution consists only of omitting the flag `-p`. |
+
+## Examples
+
+| Command| Effect|
+|  :--   |  :--  |
+| /zh&#160;help&#160;&#x2011;a | Display all commands, including those you don't have access to. |
+| /zh&#160;help&#160;&#x2011;t&#160;Z3dd7 | Display all commands Z3dd7 has access to. |
+| /zh&#160;claim | Claim the horse you are mounting and give it a random name. |
+| /zh&#160;claim&#160;Arod | Claim the horse you are mounting and give it the name Arod. |
+| /zh&#160;claim&#160;&#x2011;i&#160;3&#160;&#x2011;a | Claim the horse of id 3 that is already belonging to you and give it its previous name. |
+| /zh&#160;claim&#160;&#x2011;i&#160;2&#160;Pegasus&#160;&#x2011;t&#160;Z3dd7&#160;&#x2011;a | Claim the horse of id 2 belonging to Z3dd7 and give it the name Pegasus. |
+| /zh&#160;give&#160;Z3dd7 | Give you favorite horse (or the one you are mounting) to Z3dd7. |
+| /zh&#160;tp&#160;&#x2011;i&#160;1 | Teleport yourself to your horse of id 1. |
+| /zh&#160;tp | Teleport yourself to your favorite horse (or the one you are mounting). |
+| /zh&#160;here&#160;&#x2011;t&#160;Z3dd7&#160;&#x2011;a&#160;&#x2011;i&#160;4 | Teleport the horse of id 4 belonging to Z3dd7 to yourself. |
