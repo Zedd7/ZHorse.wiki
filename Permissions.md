@@ -1,4 +1,4 @@
-In order to give **administrator access** to a player, give him the `zh.*` permission. This permission is automatically given to operators.\
+In order to give **administrator access** to a player, give him the `zh.*` permission. This permission is automatically given to server operators.\
 This permission should not be confused with `zh.admin.*`, `zh.admin`, `zh.*.admin` or `zh.<command>.admin` as those permissions deal with the command `/zh admin` and the admin mode of commands.
 
 You can give **access to the basic set** of commands and functionalities with the `zh.use` permission.  \
