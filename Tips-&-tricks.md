@@ -40,6 +40,12 @@ Let's now take a look at the following valid examples :
 ### How to protect horses against dragon breath ?
 Currently, the protection `DRAGON_BREATH` is available for use in the config but is not used by Bukkit/Spigot. Use `ENTITY` instead.
 
+### How to use /zh admin import ?
+This command is to used only if you plan to switch to another database (`YAML` to `MySQL` or `SQLite`, `SQLite` to `MySQL` or `MySQL` to `SQLite`).  \
+The **conflict policy is to ignore changes for already existing records**. It is then not recommended to use this command if your new database is already partially filled after days of use.  \
+If ZHorse is not already using the new database, you must configure the config to do so and execute `/zh reload` to apply the changes.
+Then, execute `/zh admin import <old database>` to automatically import your old data into your new database.
+
 ### How to upgrade from 1.5.2- to 1.6.0+ ?
 Since version 1.6.0 `YAML` databases are no longer supported. `MySQL` (complex but powerful) or `SQLite` (simple but basic) are to be used instead. To import your old `YAML` database, follow the steps below :
 1. Stop your server
@@ -49,15 +55,11 @@ Since version 1.6.0 `YAML` databases are no longer supported. `MySQL` (complex b
 5. Restart your server
 6. Configure the parameters for the database you want to use in config (by default, a `SQLite` database is automatically generated)
 7. Execute `/zh reload` to apply the changes
-8. Execute `/zh admin import YAML` to import your old data into your new database (more details in )
+8. Execute `/zh admin import YAML` to import your old data into your new database (more details in [`/zh admin import` tutorial](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks#how-to-use-zh-admin-import-))
 
-### How to use /zh admin import ?
-This command is to use only if you plan to switch to another database (YAML to MySQL/SQLite, SQLite to MySQL or MySQL to SQLite).
-The conflict policy is to ignore changes for already existing records. So avoid using this command if your new ZHorse database is already partially filled after days of use.
-If ZHorse is not already using the new database, you must configure the config to do so, and execute /zh reload to apply the changes.
-Then, execute /zh admin import <old_database> to automatically import your old data into your new database.
-Common mistakes :
-If a player is told that his claim limit has been reached but, according to the config, it should not : It is very likely that the Groups config section has been wrongly configured.
+## Common mistakes
+
+### If a player is told that his claim limit has been reached but, according to the config, it should not : It is very likely that the Groups config section has been wrongly configured.
 If the player belongs to the permission group ExampleGroup, make sure that there is an entry for this group in ZHorse's config (the name of the group must match !) and that the claim-limit is greater than 0.
 
 ## Incompatibility fixes :
