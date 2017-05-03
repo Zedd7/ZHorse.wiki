@@ -1,4 +1,4 @@
-## Commands
+# Commands
 
 ### How to read command usages ?
 Let's take the command `/zh give (-i horseID) (-p) playerName` for example, this syntax means that you **have to** provide a player name, but using the `-p` flag identifier and providing the `-i horseID` flag is **optional** (It however gives you better control on the command).  \
@@ -35,7 +35,9 @@ Let's now take a look at the following valid examples :
 | /zh&#160;spawn&#160;baby&#160;:30%:&#160;mule&#160;tamed | Spawn a tamed baby mule with 30% of the maximum speed and random values for hearts and jump strength. |
 | /zh&#160;spawn&#160;lama&#160;creamy&#160;4 | Spawn a wild llama with custom appearance and a strength of 4, meaning it can carry `3*4 = 12` stacks in its chest. |
 
-## Administration
+# Administration
+
+## General
 
 ### How to protect horses against dragon breath ?
 Currently, the protection `DRAGON_BREATH` is available for use in the config but is not used by Bukkit/Spigot. Use `ENTITY` instead.
@@ -59,13 +61,25 @@ Since version 1.6.0 `YAML` databases are no longer supported. `MySQL` (complex b
 
 ## Common mistakes
 
-### If a player is told that his claim limit has been reached but, according to the config, it should not : It is very likely that the Groups config section has been wrongly configured.
-If the player belongs to the permission group ExampleGroup, make sure that there is an entry for this group in ZHorse's config (the name of the group must match !) and that the claim-limit is greater than 0.
+### Unexpected "limit reached" message
+If a player is told that his claim limit has been reached but, according to the config, it should not, it is very likely that the `Groups` config section has been wrongly configured.  \
+If the player belongs to the **permission group** "ExampleGroup" (defined by a plugin like PermissionsEx), make sure that there is an entry for this group in **ZHorse's config** (the name of the group must match) and that the `claims-limit` value is greater than 0.  \
+Note that the `permission` config option of a group must only be used if you don't want the configured group name to match an existing permission group name !
+```yaml
+Groups:
+  ExampleGroup:
+    color: <dark_aqua>
+    color-bypass: false
+    claims-limit: 5
+```
 
 ## Incompatibility fixes :
 
-### If a horse can not be teleported or spawned (become invisible) in a Worldguard region in which the flag "mob-spawning" is denied, set "block-plugin-spawning" to "false" in Worldguard's config.
+### Unsuccessful horse teleportation
+If a horse can not be teleported or spawned (become invisible) in a Worldguard region in which the flag `mob-spawning` is denied, set `block-plugin-spawning` to `false` in Worldguard's config.
 
-### If a player is told he can not unmount a horse, set the concerned region's Worldguard "ride" flag to allow.
+### Unable to dismount a horse
+If a player is told he can not dismount a horse, set the concerned region's Worldguard `ride` flag to `allow`.
 
-### If a player try to mount a locked horse and ends up stucked in an infinite mount-unmount loop, update the plugin "HorseTpWithMe".
+### Mount-dismount loop
+If a player tries to mount a locked horse and ends up stucked in an infinite mount-dismount loop, update the plugin HorseTpWithMe.
