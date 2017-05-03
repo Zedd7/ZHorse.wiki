@@ -59,8 +59,8 @@ However, you cannot replace more than one flag at once (except for the `-a` flag
 
 ## Examples
 
-| Command| Effect|
-|  :--   |  :--  |
+| Command | Effect |
+|   :--   |  :--   |
 | /zh&#160;help&#160;&#x2011;a | Display all commands, including those you don't have access to. |
 | /zh&#160;help&#160;&#x2011;t&#160;Z3dd7 | Display all commands Z3dd7 has access to. |
 | /zh&#160;claim | Claim the horse you are mounting and give it a random name. |
