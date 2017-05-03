@@ -76,10 +76,10 @@ Groups:
 ## Incompatibility fixes :
 
 ### Unsuccessful horse teleportation
-If a horse can not be teleported or spawned (become invisible) in a Worldguard region in which the flag `mob-spawning` is denied, set `block-plugin-spawning` to `false` in Worldguard's config.
+If a horse cannot be teleported or spawned (become invisible) in a Worldguard region in which the flag `mob-spawning` is denied, set `block-plugin-spawning` to `false` in Worldguard's config.
 
 ### Unable to dismount a horse
-If a player is told he can not dismount a horse, set the concerned region's Worldguard `ride` flag to `allow`.
+If a player is told he cannot dismount a horse, set the concerned region's Worldguard `ride` flag to `allow`.
 
 ### Mount-dismount loop
 If a player tries to mount a locked horse and ends up stucked in an infinite mount-dismount loop, update the plugin HorseTpWithMe.
