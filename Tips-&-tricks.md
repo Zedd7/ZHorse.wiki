@@ -1,4 +1,4 @@
-## General
+## Commands
 
 ### How to read command usages ?
 Let's take the command `/zh give (-i horseID) (-p) playerName` for example, this syntax means that you **have to** provide a player name, but using the `-p` flag identifier and providing the `-i horseID` flag is **optional** (It however gives you better control on the command).  \
@@ -8,6 +8,10 @@ Take a look at the [Command page](https://github.com/Xibalba/ZHorse/wiki/Command
 ### How to withdraw a horse from sale ?
 Once a horse has been put up for sale using the `/zh sell <price>` command, it can be withdrawn from sale using the same command but with the price left blank.  \
 Claiming or giving a horse on sale will also withdraw it from sale.
+
+### What does /zh friend add Z3dd7 do ?
+Having a player in your friends list will allow him to bypass protections of your horse and thus consider it as shared.  \
+As of version 1.6.7, that player will also be able to execute any command such as `/zh here` or `zh kill` on that horse.
 
 ### How to use /zh spawn ?
 First, type `/zh help spawn`. A list of horse variants, styles and colors will be displayed to you, in addition to the command usage :
@@ -26,28 +30,26 @@ Let's now take a look at the following valid examples :
 |   :--   |  :--   |
 | /zh&#160;spawn | Spawn a random horse, donkey, mule or llama with random appearance and statistics. |
 | /zh&#160;spawn&#160;zombie&#160;tamed&#160;baby | Spawn a tamed baby undead horse. (undead_horse, undead, zombie and zomb are also valid). |
-| /zh&#160;spawn&#160;tamed&#160;donkey&#160;20:15%:50% | Spawn a tamed donkey with 20 hearts, 15% of the max speed and 50% of the max jump strength. |
-| /zh spawn whitefield chestnust 20::50 | Spawn a wild horse with custom appearance, 20 hearts, 50% of the max jump strength and a random speed. (Note that you can also skip the '%' char) |
-| /zh spawn baby :30%: mule tamed | Spawn a tamed baby mule with 30% of the max speed and random hearts and jump strength. |
-| /zh spawn lama creamy 4 | Spawn a wild llama with custom appearance and a strength of 4, meaning it can carry 3*4 = 12 stacks in its chest. |
+| /zh&#160;spawn&#160;tamed&#160;donkey&#160;20:15%:50% | Spawn a tamed donkey with 20 hearts, 15% of the maximum speed and 50% of the maximum jump strength. |
+| /zh&#160;spawn&#160;whitefield&#160;chestnust&#160;20::50 | Spawn a wild horse with custom appearance, 20 hearts, 50% of the maximum jump strength and a random speed. (Note that you can also skip the '%' char) |
+| /zh&#160;spawn&#160;baby&#160;:30%:&#160;mule&#160;tamed | Spawn a tamed baby mule with 30% of the maximum speed and random values for hearts and jump strength. |
+| /zh&#160;spawn&#160;lama&#160;creamy&#160;4 | Spawn a wild llama with custom appearance and a strength of 4, meaning it can carry `3*4 = 12` stacks in its chest. |
 
-### What does /zh friend add Z3dd7 do ?
-Having a player in your friends list will allow him to bypass protections of your horse and thus consider it as shared. However, that player won't be able to execute more commands than before on that horse (/zh kill, for example, won't work).
+## Administration
 
-### How to protect horses against dragon's breath ?
-Currently, the protection against "DRAGON_BREATH" is available for use in config but is not used by Bukkit/Spigot. Use "ENTITY" instead.
+### How to protect horses against dragon breath ?
+Currently, the protection `DRAGON_BREATH` is available for use in the config but is not used by Bukkit/Spigot. Use `ENTITY` instead.
 
-### How to import data from an old database ?
-Since version 1.6.0 YAML database is no longer supported, MySQL (complex but powerful) or SQLite (simple but slow) are to be used instead.
-To update from version 1.5.2 to 1.6.0+, follow the steps below :
-Stop your server
-Delete or rename config.yml to generate the new options
-Delete or rename any locale file to generate the new messages
-Update ZHorse.jar to version 1.6.0 or newer
-Restart your server
-Configure the parameters for the database you want to use in config
-Execute /zh reload to apply the changes
-Execute /zh admin import yaml to import your old data into your new database (more details in the next chapter)
+### How to upgrade from 1.5.2- to 1.6.0+ ?
+Since version 1.6.0 `YAML` databases are no longer supported. `MySQL` (complex but powerful) or `SQLite` (simple but basic) are to be used instead. To import your old `YAML` database, follow the steps below :
+1. Stop your server
+2. Delete or rename `config.yml` to generate the new options
+3. Delete or rename any `locale_XX.yml` file to generate the new messages
+4. Update `ZHorse.jar` to version 1.6.0 or newer
+5. Restart your server
+6. Configure the parameters for the database you want to use in config (by default, a `SQLite` database is automatically generated)
+7. Execute `/zh reload` to apply the changes
+8. Execute `/zh admin import YAML` to import your old data into your new database (more details in )
 
 ### How to use /zh admin import ?
 This command is to use only if you plan to switch to another database (YAML to MySQL/SQLite, SQLite to MySQL or MySQL to SQLite).
