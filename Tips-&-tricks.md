@@ -83,7 +83,10 @@ Groups:
 
 ## Incompatibility fixes :
 
-### Unsuccessful horse teleportation
+### Horse teleportation bug
+If teleporting a horse using `/zh here` causes it to disappear, consider setting `Settings.use-old-teleport-method` to `true` in the config. It will switch the teleportation method to Bukkit's one.
+
+### Horse teleportation blocked
 If a horse cannot be teleported or spawned (become invisible) in a Worldguard region in which the flag `mob-spawning` is denied, set `block-plugin-spawning` to `false` in Worldguard's config.
 
 ### Unable to dismount a horse
