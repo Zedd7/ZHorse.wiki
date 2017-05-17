@@ -62,15 +62,23 @@ Since version 1.6.0 `YAML` databases are no longer supported. `MySQL` (complex b
 ## Common mistakes
 
 ### Unexpected "limit reached" message
-If a player is told that his claim limit has been reached but, according to the config, it should not, it is very likely that the `Groups` config section has been wrongly configured.  \
-If the player belongs to the **permission group** "ExampleGroup" (defined by a plugin like PermissionsEx), make sure that there is an entry for this group in **ZHorse's config** (the name of the group must match) and that the `claims-limit` value is greater than 0.  \
-Note that the `permission` config option of a group must only be used if you don't want the configured group name to match an existing permission group name !
+If a player is told that his claim limit has been reached but, according to the config, it should not, it is very likely that the `Groups` config section has been wrongly configured.
+
+If the player belongs to the **permission group** "ExampleGroup" (defined by a plugin like PermissionsEx) make sure that there is an entry for this group in **ZHorse's config** (the name of the group must match) and that the `claims-limit` value is greater than 0.
+
+Note that the `permission` config option of a group must only be used if you don't want the configured group name to match an existing permission group name ! If so, ZHorse will act like if that configured group actually existed and will consider that any player belongs to that group if he doesn't belong to an existing group and has the configured permission.  \
+The example below describes such a fake group.
 ```yaml
 Groups:
   ExampleGroup:
     color: <dark_aqua>
     color-bypass: false
     claims-limit: 5
+  FakeGroup:
+    color: <dark_aqua>
+    color-bypass: false
+    claims-limit: 5
+    permission: zh.group.fake
 ```
 
 ## Incompatibility fixes :
