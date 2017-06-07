@@ -13,7 +13,7 @@
 * Made horse status display in full.
 * Added owner/tamer assignation when teleporting/spawning a horse.
 * Added a protection against possible horse duplicates.
-* Fixed Minecraft bug causing horses mounted by offline players to disappear (Fix a potential bug exploit).
+* Fixed Minecraft bug causing horses mounted by offline players to disappear.
 * Fixed new players not having a valid claims limit.
 * Fixed command fail when a non-number argument was provided for the horse ID.
 * Fixed /zh claim failing when executed on an already claimed horse in admin mode.
