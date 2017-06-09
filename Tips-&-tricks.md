@@ -11,7 +11,7 @@ Claiming or giving a horse on sale will also withdraw it from sale.
 
 ### What does `/zh friend add Z3dd7` do ?
 Having a player in your friends list will allow him to bypass control protections of your horse and consider it as shared, regardless of its actual status. It will however not bypass management protections.  \
-Thus, that player will be able to mount your horse, open its inventory and submit it to any control command such as `/zh here` or `/zh tp` but no management command such as `/zh kill` or `/zh sell`. 
+Thus, that player will be able to mount your horse, open its inventory and submit it to any control command such as `/zh here` or `/zh tp`, but no management command such as `/zh kill` or `/zh sell`. 
 
 ### How to use /zh spawn ?
 First, type `/zh help spawn`. A list of horse variants, styles and colors will be displayed to you, in addition to the command usage :
