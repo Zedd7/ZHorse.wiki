@@ -9,8 +9,8 @@ Take a look at the [Command page](https://github.com/Xibalba/ZHorse/wiki/Command
 Once a horse has been put up for sale using the `/zh sell <price>` command, it can be withdrawn from sale using the same command but with the price left blank.  \
 Claiming or giving a horse on sale will also withdraw it from sale.
 
-### What does /zh friend add Z3dd7 do ?
-Having a player in your friends list will allow him to bypass control protections of your horse and thus consider it as shared regardless of its actual status. It will however not bypass management protections.  \
+### What does `/zh friend add Z3dd7` do ?
+Having a player in your friends list will allow him to bypass control protections of your horse and consider it as shared, regardless of its actual status. It will however not bypass management protections.  \
 Thus, that player will be able to mount it, open its inventory and submit it to any control command such as `/zh here` or `/zh tp` but no management command such as `/zh kill` or `/zh sell`. 
 
 ### How to use /zh spawn ?
