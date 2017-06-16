@@ -17,12 +17,12 @@ Thus, that player will be able to mount your horse, open its inventory and perfo
 First, type `/zh help spawn`. A list of horse variants, styles and colors will be displayed to you, in addition to the command usage :
 
 <p align="center">
-<code>/zh spawn (variant) (style) (color) ('tamed') ('baby') (health):(speed%):(jump%) (strength)</code>
+<code>/zh spawn (variant) (style) (color) ('tamed') ('adult'|'baby') (health):(speed%):(jump%) (strength)</code>
 </p>
 
 As all arguments are between parenthesis, you can skip or swap any of them. However, if you provide either the health, speed or jump argument, you **must** provide the two colons `::` and insert the desired horse statistic at the adequate position.  \
 Take note that the values of the speed and the jump strength must be given accordingly to the stats display mode that you have chosen with the `/zh settings stats <display mode>` command.  \
-Also, `tamed` and `baby` are to be written in full, while `strength` defines how many items a llama chest can hold (see ["Strength"  NBT-tag on Minecraft wiki](http://minecraft.gamepedia.com/Llama#Data_values)).
+Also, `tamed`, `adult` and `baby` are to be written in full, while `strength` defines how many items a llama chest can hold (see ["Strength"  NBT-tag on Minecraft wiki](http://minecraft.gamepedia.com/Llama#Data_values)).
 
 Let's now take a look at the following valid examples :
 
