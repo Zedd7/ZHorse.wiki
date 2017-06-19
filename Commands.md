@@ -3,7 +3,7 @@
 The main ZHorse command is `/zhorse`, for which the alias `/zh` is provided.  \
 You can create your own alias for all ZHorse commands by using the file `commands.yml` provided by Bukkit.
 
-**Legend** : `/zhorse <command> <mandatory parameters> [optional parameters] [-i horseID] [-p playerName] [-a]`
+**Legend** : `/zhorse <command> <mandatory parameters> [optional parameters] [-i horse ID] [-p player name] [-a]`
 
 | Command | Parameter | Description | Permission |
 |  :---   |   :---    |    :---     |    :---    |
@@ -41,7 +41,7 @@ Flags that require an argument (`-i` and `-p`) must be separated from their argu
 | Flag | Description | Permission |
 | :--: |    :--     |    :--    |
 | &#x2011;a | Enable the admin mode for the command, allowing to override most of ZHorse protections (horse ownership, claim limit, horse stats thresholds). | zh.\<command\>.admin |
-| &#x2011;i&#160;horseID | The command will target the player's horse whose ID correspond to the one provided in `horseID`, instead of targeting the horse currently mounted by the player. | |
+| &#x2011;i&#160;horse ID | The command will target the player's horse whose ID correspond to the one provided in `horse ID`, instead of targeting the horse currently mounted by the player. | |
 | &#x2011;p&#160;player | The command will target the horses of the player whose name correspond to the one provided in `player`, instead of the horses of the command sender. | |
 
 ### Without command flags
@@ -53,9 +53,10 @@ However, you cannot replace more than one flag at once (except for the `-a` flag
 | Flag | Substitute |
 | :--: |    :--     |
 | &#x2011;a | A **blank** if the config option `auto-admin` is set to `true` for that command. |
-| &#x2011;i&#160;horseID | The **horse name** or a **blank** if you are not already mounting a horse. The flag will be replaced by the corresponding horse ID. |
+| &#x2011;i&#160;horse ID | The **horse name** or a **blank** if you are not already mounting a horse. The flag will be replaced by the corresponding horse ID. |
 | &#x2011;p&#160;player | The **player name**. The substitution consists only of omitting the flag `-p`. |
 
+Another trick is to define a favorite horse ID (`1` by default) by the mean of the command `/zh settings favorite` and to leave the field of the horse ID/name blank (just as when you are mounting a horse) in order for it to be automatically replaced by your favorite horse ID.
 
 ## Examples
 
