@@ -23,12 +23,38 @@ You can create your own alias for all ZHorse commands by using the file `command
 | /zh&#160;protect | | Prevent the horse from being hurt | zh.protect |
 | /zh&#160;reload | | Reload all ZHorse's files | zh.reload |
 | /zh&#160;rename | [horse name] | Rename the horse | zh.rename |
+| /zh&#160;rez | [horse name] | Resurrect the most recently dead horse | zh.rez |
 | /zh&#160;sell | [price] | Put the horse up for sale | zh.sell |
 | /zh&#160;settings | \<option\> <value\> | Ajust personal settings | zh.settings.* |
 | /zh&#160;share | | Share the horse with other players | zh.share |
 | /zh&#160;spawn | [variant] [health] [speed] [...] | Spawn a cutom horse | zh.spawn |
 | /zh&#160;tame | | Tame the horse | zh.tame |
 | /zh&#160;tp | | Teleport you to the horse | zh.tp |
+
+### `/zh admin` sub-command list
+
+| Sub-command | Parameter | Description | Permission |
+|  :---   |   :---    |    :---     |    :---    |
+| /zh&#160;admin&#160;burial | [&#x2011;p] \<player\> | Clear all dead horses from the database | zh.admin.burial |
+| /zh&#160;admin&#160;clear | [&#x2011;p] \<player\> | Clear a living horse from the database | zh.admin.clear |
+| /zh&#160;admin&#160;import | \<database\> | Import external data in your current database | zh.admin.import |
+
+### `/zh friend` sub-command list
+
+| Sub-command | Parameter | Description | Permission |
+|  :---   |   :---    |    :---     |    :---    |
+| /zh&#160;friend&#160;add | [&#x2011;p] \<player\> | Add a player to your friends list | zh.friend.add |
+| /zh&#160;friend&#160;list | | Display your friends list | zh.friend.list |
+| /zh&#160;friend&#160;remove | [&#x2011;p] \<player\> | Remove a player from your friends list | zh.friend.remove |
+
+### `/zh settings` sub-command list
+
+| Sub-command | Parameter | Description | Permission |
+|  :---   |   :---    |    :---     |    :---    |
+| /zh&#160;settings&#160;favorite | [&#x2011;i] \<horse ID\> | Define your favorite horse | zh.settings.favorite |
+| /zh&#160;settings&#160;language | \<language\> | Define the language of notifications | zh.settings.language |
+| /zh&#160;settings&#160;stats | \<display mode\> | Define horse stats display mode | zh.settings.stats |
+| /zh&#160;settings&#160;swap | \<horse ID 1\> \<horse ID 2\> | Swap two horse IDs | zh.settings.swap |
 
 ## Advanced use
 
