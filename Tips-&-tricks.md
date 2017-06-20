@@ -16,7 +16,7 @@ Thus, that player will be able to mount your horse, open its inventory and perfo
 ### How to use /zh spawn ?
 First, type `/zh help spawn`. A list of horse variants, styles and colors will be displayed to you, in addition to the command usage :
 
-`/zh spawn (variant) (style) (color) ('tamed') ('adult'|'baby') (health):(speed%):(jump%) (strength)`
+`/zh spawn (variant) (style) (color) ('tamed') ('adult' | 'baby') (health):(speed%):(jump%) (strength)`
 
 As all arguments are between parenthesis, you can skip or swap any of them. However, if you provide either the health, speed or jump argument, you **must** provide the two colons `::` and insert the desired horse statistic at the adequate position.  \
 Take note that the values of the speed and the jump strength must be given accordingly to the stats display mode that you have chosen with the `/zh settings stats <display mode>` command.  \
