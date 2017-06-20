@@ -14,11 +14,11 @@ You can create your own alias for all ZHorse commands by using the file `command
 | /zh&#160;friend | \<action\> [player] | Manage your friends | zh.friend.* |
 | /zh&#160;give | [&#x2011;p] \<player\> | Give the horse to another player | zh.give |
 | /zh&#160;heal | | Heal the horse | zh.heal |
-| /zh&#160;help | [command name] | Display the available commands | zh.help |
+| /zh&#160;help | [command name] [#page] | Display the available commands | zh.help |
 | /zh&#160;here | | Teleport the horse to you | zh.here |
 | /zh&#160;info | | Display informations about the horse | zh.info |
 | /zh&#160;kill | | Kill the horse | zh.kill |
-| /zh&#160;list | | Display the list of claimed horses | zh.list |
+| /zh&#160;list | [#page] | Display the list of claimed horses | zh.list |
 | /zh&#160;lock | | Protect the horse against theft | zh.lock |
 | /zh&#160;protect | | Prevent the horse from being hurt | zh.protect |
 | /zh&#160;reload | | Reload all ZHorse's files | zh.reload |
