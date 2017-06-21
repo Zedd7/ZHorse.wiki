@@ -2,7 +2,7 @@ In order to give **administrator access** to a player, give him the `zh.*` permi
 It should not be confused with `zh.admin.*`, `zh.admin`, `zh.*.admin` or `zh.<command>.admin` as those permissions deal with the command `/zh admin` and the admin mode of commands.
 
 You can give **access to the basic set** of commands and functionalities with the `zh.use` permission.  \
-To block a few commands in the basic set, give the `zh.use` permission and deny any unwanted permission. That way, you won't need to update the permissions every time a new command is added.
+To block a few commands in the basic set, give the `zh.use` permission and deny any unwanted permission. This way, you won't need to update the permissions every time a new command is added.
 
 In order **to use a command, a player must own the related permission** `zh.<command>`.  \
 Sub-commands work in the same way : `zh.<command>.<sub-command>`.
