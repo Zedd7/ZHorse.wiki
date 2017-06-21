@@ -3,7 +3,7 @@ This is the default config, in the form of which it is automatically generated u
 Its configuration should be self-explanatory but, if you encounter a problem, the solution might be explained in the [Tips & tricks page](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks). Otherwise, feel free to [PM me on Spigot](https://www.spigotmc.org/conversations/add) (search for `Z3dd7`) or [create a new issue](https://github.com/Xibalba/ZHorse/issues/new) !
 
 ```yaml
-Version: 1.6.6
+Version: 1.6.7
 
 Commands:
 
@@ -50,14 +50,17 @@ Commands:
   lock:
     auto-admin: false
     cost: 0
-  rename:
+  protect:
     auto-admin: false
     cost: 0
-  protect:
+  rename:
     auto-admin: false
     cost: 0
   reload:
     auto-admin: true
+    cost: 0
+  rez:
+    auto-admin: false
     cost: 0
   sell:
     auto-admin: false
@@ -85,6 +88,7 @@ Databases:
   type: SQLite
 
   # Configuration section for MySQL. You can remove it if MySQL is disabled.
+  # The field table-prefix is optional and doesn't need to end with '_'.
   mysql-config:
     host: 127.0.0.1
     port: 3306
@@ -107,7 +111,7 @@ Groups:
   # The value of claims-limit defines how much horses a player can claim.
   # The permission is optional if the group is defined in a perms plugin.
   # Membership of the group is simulated for whoever has the permission.
-  
+
   visitor:
     color: <f>
     color-bypass: false
@@ -197,7 +201,7 @@ Protections:
 
   # The list of damage types that /zh protect will block.
   # Disable any protection by negating "enabled" or deleting the line.
-  
+
   # Damages caused by players only.
 
   OWNER_ATTACK:
@@ -222,6 +226,8 @@ Protections:
   ENTITY_ATTACK:
     enabled: false
   ENTITY_EXPLOSION:
+    enabled: false
+  ENTITY_SWEEP_ATTACK:
     enabled: false
   FALL:
     enabled: false
@@ -270,7 +276,7 @@ Settings:
 
   # Set to true to block /zh here on leashed horses.
   block-leashed-teleport: false
-  
+
   # Set to true to block /zh here on mounted horses.
   block-mounted-teleport: false
 
@@ -294,25 +300,35 @@ Settings:
   # Set to -1 for infinite range.
   tp-max-range: -1
 
+  # Set to false to disable respawn of missing horses.
+  # If a horse happens to be missing (possible bug) and its
+  # stats and inventory are registered in the database (automatic),
+  # a perfect copy of it will be spawned at its last seen location.
+  respawn-missing-horse: true
+
+  # Set to false to prevent items from being stored on horse death.
+  # It will make them available for looting but they will not be
+  # restored in the horse's inventory when it gets resurrected.
+  restore-inventory: true
+
+  # The number of dead horses kept in the database for each player.
+  # Higher values allow players to resurrect more dead horses.
+  # Lower values (including 0, to disable) use less space in the database.
+  rez-stack-size: 5
+
   # Set to true to hide all ZHorse messages in chat.
   mute-console: false
-
-  # Set to false to disable respawn of missing horses.
-  # If a horse happen to be missing (possible bug) and its
-  # stats and inventory are registered in the database (automatic),
-  # a perfect copy of it will be respawned at its last seen location.
-  respawn-missing-horse: true
 
   # Set to true to switch to the teleportation method used in 1.4-.
   # This is only recommended for servers using plugins that are
   # incompatible with the new 1.5+ teleportation method.
   # The new method remove horses and respawn them at destination.
   use-old-teleport-method: false
-  
+
   # Set to true to make default stats display mode use unrounded horse stats.
   # Does not affect actual horse stats, only apply to /zh spawn and /zh info.
   use-exact-stats: false
-  
+
   # Set to false to use Bukkit thresholds for horse stats.
   # Does not affect actual horse stats, only apply to /zh spawn and /zh info.
   use-vanilla-stats: true
