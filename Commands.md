@@ -3,7 +3,7 @@
 The main ZHorse command is `/zhorse`, for which the alias `/zh` is provided.  \
 You can create your own alias for all ZHorse commands by using the file `commands.yml` provided by Bukkit.
 
-**Legend** : `/zhorse <command> <mandatory parameters> [optional parameters] [-i horse ID] [-p player name] [-a]`
+**Legend** : `/zhorse <command> <mandatory parameters> [optional parameters]`
 
 | Command | Parameter | Description | Permission |
 |  :---   |   :---    |    :---     |    :---    |
