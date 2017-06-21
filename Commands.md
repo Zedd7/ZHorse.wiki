@@ -67,7 +67,7 @@ Flags that require an argument (`-i` and `-p`) must be separated from their argu
 | Flag | Description | Permission |
 | :--: |    :--     |    :--    |
 | &#x2011;a | Enable the admin mode for the command, allowing to override most of ZHorse protections (horse ownership, claim limit, horse stats thresholds). | zh.\<command\>.admin |
-| &#x2011;i&#160;horse ID | The command will target the player's horse whose ID correspond to the one provided in `horse ID`, instead of targeting the horse currently mounted by the player. | |
+| &#x2011;i&#160;horse&#160;ID | The command will target the player's horse whose ID correspond to the one provided in `horse ID`, instead of targeting the horse currently mounted by the player. | |
 | &#x2011;p&#160;player | The command will target the horses of the player whose name correspond to the one provided in `player`, instead of the horses of the command sender. | |
 
 ### Without command flags
