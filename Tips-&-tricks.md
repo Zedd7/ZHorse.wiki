@@ -5,15 +5,31 @@ Let's take the command `/zh give (-i horseID) (-p) playerName` for example, this
 In other words, ZHorse will be happy with `/zh give Z3dd7` as a command instance (Give the horse you are mounting to Z3dd7) but will also accept `/zh give -i 5 -p Z3dd7` (Give your 5th horse to Z3dd7).  \
 Take a look at the [Command page](https://github.com/Xibalba/ZHorse/wiki/Commands) to learn how to master ZHorse commands.
 
+### What are the different modes of horse protection ?
+There are three security levels
+* `locked` (enable/disable with `/zh lock`) : No one, except friends, can mount the horse nor open its inventory.
+* `restricted` (default security level) : Everyone can mount the horse but only friends can open its inventory.
+* `shared` (enable/disable with `/zh share`) : Everybody can mount the horse and open its inventory.
+
+And one protection mode against damages :
+
+* `protected` (enable/disable with `/zh protect`) : Protected horses cannot be damaged by some events defined by the server's administration.
+
+All these modes can be assigned by default when a horse is claimed by enabling the config option `Settings.{lock, share, protect}-on-claim`.
+
 ### How to withdraw a horse from sale ?
 Once a horse has been put up for sale using the `/zh sell <price>` command, it can be withdrawn from sale using the same command but with the price left blank.  \
 Claiming or giving a horse on sale will also withdraw it from sale.
 
+### How to sell a locked horse ?
+Because locked horses cannot be mounted by potential buyers, one could wonder how they are supposed to buy the horse ? Here are two solutions :
+1. Unlock the horse and thus put it in `restricted` mode.
+
 ### What does `/zh friend add Z3dd7` do ?
-Having a player in your friends list will allow him to bypass control protections of your horse and consider it as shared, regardless of its actual status. It will however not bypass management protections.  \
+Having a player in your friends list will allow him to bypass control protections of your horse and consider it as `shared`, regardless of its actual status. It will however not bypass management protections.  \
 Thus, that player will be able to mount your horse, open its inventory and perform any control command such as `/zh here` or `/zh tp` on it. Management commands such as `/zh free` or `/zh sell` will still be blocked. 
 
-### How to use /zh spawn ?
+### How to use `/zh spawn` ?
 First, type `/zh help spawn`. A list of horse variants, styles and colors will be displayed to you, in addition to the command usage :
 
 `/zh spawn (variant) (style) (color) ('tamed') ('adult' | 'baby') (health):(speed%):(jump%) (strength)`
@@ -40,7 +56,7 @@ Let's now take a look at the following valid examples :
 ### How to protect horses against dragon breath ?
 Currently, the protection `DRAGON_BREATH` is available for use in the config but is not used by Bukkit/Spigot. Use `ENTITY` instead.
 
-### How to use /zh admin import ?
+### How to use `/zh admin import` ?
 This command is to used only if you plan to switch to another database (`YAML` to `MySQL` or `SQLite`, `SQLite` to `MySQL` or `MySQL` to `SQLite`).  \
 The **conflict policy is to ignore changes for already existing records**. It is then not recommended to use this command if your new database is already partially filled after days of use.  \
 If ZHorse is not already using the new database, you must configure the config to do so and execute `/zh reload` to apply the changes.
