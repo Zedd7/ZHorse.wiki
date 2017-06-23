@@ -23,7 +23,8 @@ Claiming or giving a horse on sale will also withdraw it from sale.
 
 ### How to sell a locked horse ?
 Because locked horses cannot be mounted by potential buyers, one could wonder how they are supposed to buy the horse ? Here are two solutions :
-1. Unlock the horse and thus put it in `restricted` mode.
+1. Unlock the horse and thus put it in `restricted` mode. As explained in the [protection modes tutorial](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks#what-are-the-different-modes-of-horse-protection-), players will be able to try the horse before buying it but won't be able to open its inventory. To prevent them from stealing the horse, either bring it back with `/zh here` or `/zh stable`, or showcase him in a locked area.
+2. Keep the horse locked. Horse stats will be displayed to potential buyers when they attempt to mount it. To buy the horse, they would then need to execute `/zh buy <horse name> -p <owner name>` as explained in the [advanced use of commands tutorial](https://github.com/Xibalba/ZHorse/wiki/Commands#advanced-use).
 
 ### What does `/zh friend add Z3dd7` do ?
 Having a player in your friends list will allow him to bypass control protections of your horse and consider it as `shared`, regardless of its actual status. It will however not bypass management protections.  \
