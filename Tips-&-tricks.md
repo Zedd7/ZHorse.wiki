@@ -19,7 +19,7 @@ All these modes can be assigned by default when a horse is claimed by enabling t
 
 ### How to withdraw a horse from sale ?
 Once a horse has been put up for sale using the `/zh sell <price>` command, it can be withdrawn from sale using the same command but with the price left blank.  \
-Claiming or giving a horse on sale will also withdraw it from sale.
+Claiming or giving a horse for sale will also withdraw it from sale.
 
 ### How to sell a locked horse ?
 Because locked horses cannot be mounted by potential buyers, one could wonder how they are supposed to buy the horse ? Here are two solutions :
