@@ -74,7 +74,7 @@ Flags that require an argument (`-i` and `-p`) must be separated from their argu
 
 If you don't understand how flags work or if don't want to use/remember them, you can just replace them with blanks or player/horse names. ZHorse will then try to automatically convert your command into a valid one in regard to command flags.
 
-However, you cannot replace more than one flag at once (except for the `-a` flag), so if two flag parameters are required for a command (for example `/zh give -i 5 -t Z3dd7`), you must provide *at least* one of them (thus, `/zh give Arod -t Z3dd7` and `/zh give -i 5 Z3dd7` are valid but `/zh give Arod Z3dd7` is not).
+However, you cannot replace more than one flag at once (except for the `-a` flag), so if two flag parameters are required for a command (for example `/zh give -i 5 -p Z3dd7`), you must provide *at least* one of them (thus, `/zh give Arod -p Z3dd7` and `/zh give -i 5 Z3dd7` are valid but `/zh give Arod Z3dd7` is not).
 
 | Flag | Substitute |
 | :--: |    :--     |
@@ -89,12 +89,12 @@ Another trick is to define a favorite horse ID (`1` by default) by the mean of t
 | Command | Effect |
 |   :--   |  :--   |
 | /zh&#160;help&#160;&#x2011;a | Display all commands, including those you don't have access to. |
-| /zh&#160;help&#160;&#x2011;t&#160;Z3dd7 | Display all commands Z3dd7 has access to. |
+| /zh&#160;help&#160;&#x2011;p&#160;Z3dd7 | Display all commands Z3dd7 has access to. |
 | /zh&#160;claim | Claim the horse you are mounting and give it a random name. |
 | /zh&#160;claim&#160;Arod | Claim the horse you are mounting and give it the name Arod. |
 | /zh&#160;claim&#160;&#x2011;i&#160;3&#160;&#x2011;a | Claim the horse of id 3 that is already belonging to you and give it its previous name. |
-| /zh&#160;claim&#160;&#x2011;i&#160;2&#160;Pegasus&#160;&#x2011;t&#160;Z3dd7&#160;&#x2011;a | Claim the horse of id 2 belonging to Z3dd7 and give it the name Pegasus. |
+| /zh&#160;claim&#160;&#x2011;i&#160;2&#160;Pegasus&#160;&#x2011;p&#160;Z3dd7&#160;&#x2011;a | Claim the horse of id 2 belonging to Z3dd7 and give it the name Pegasus. |
 | /zh&#160;give&#160;Z3dd7 | Give you favorite horse (or the one you are mounting) to Z3dd7. |
 | /zh&#160;tp&#160;&#x2011;i&#160;1 | Teleport yourself to your horse of id 1. |
 | /zh&#160;tp | Teleport yourself to your favorite horse (or the one you are mounting). |
-| /zh&#160;here&#160;&#x2011;t&#160;Z3dd7&#160;&#x2011;a&#160;&#x2011;i&#160;4 | Teleport the horse of id 4 belonging to Z3dd7 to yourself. |
+| /zh&#160;here&#160;&#x2011;p&#160;Z3dd7&#160;&#x2011;a&#160;&#x2011;i&#160;4 | Teleport the horse of id 4 belonging to Z3dd7 to yourself. |
