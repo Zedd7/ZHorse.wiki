@@ -80,7 +80,7 @@ Since version 1.6.0 `YAML` databases are no longer supported. `MySQL` (complex b
 3. Append the language's code (for example `JP`) to the list of index `Languages.available` in the config. Optionally, replace the default language by the new language's code.
 4. Execute `/zh reload` or restart your server. New players will be using the new language immediately if you have defined it as the default language. Old players will need to execute `/zh settings language JP` to start using the new language.
 5. Take care to keep a copy of the localization file that you used as a base (for example `locale_EN.yml`). You will need to compare its content with that of its new version each time ZHorse is updated. Indeed, it often happens that new lines are added, that indexes are changed and that old lines' flags are removed or added.
-6. Alternatively to `5`, it is recommended to suggest your custom localization file as the official translation in your language (if it is not already a provided language) to the plugin's author. You will then be consulted before the release of every new version to update the content of your file, hence avoiding to go through `5`.
+6. Alternatively to `5`, it is recommended to suggest your custom localization file as the official translation in your language (if it is not already a provided language) to the plugin's author. You will then be consulted before the release of every new version to update the content of your file, hence avoiding to go through `5` periodically.
 
 ## Common mistakes
 
