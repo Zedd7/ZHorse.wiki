@@ -58,8 +58,8 @@ Let's now take a look at the following valid examples :
 Currently, the protection `DRAGON_BREATH` is available for use in the config but is not used by Bukkit/Spigot. Use `ENTITY` instead.
 
 ### How to use `/zh admin import` ?
-This command is to used only if you plan to switch to another database (`YAML` to `MySQL` or `SQLite`, `SQLite` to `MySQL` or `MySQL` to `SQLite`).  \
-The **conflict policy is to ignore changes for already existing records**. It is then not recommended to use this command if your new database is already partially filled after days of use.  \
+This command is to used only if you plan to switch to another database (`YAML` to `MySQL` or `SQLite`, `SQLite` to `MySQL`, or `MySQL` to `SQLite`).  \
+The **conflict policy is to ignore changes for already existing records**. Thus, it is not recommended to use this command if your new database is already partially filled after days of use.  \
 If ZHorse is not already using the new database, you must configure the config to do so and execute `/zh reload` to apply the changes.
 Then, execute `/zh admin import <old database>` to automatically import your old data into your new database.
 
@@ -73,6 +73,13 @@ Since version 1.6.0 `YAML` databases are no longer supported. `MySQL` (complex b
 6. Configure the parameters for the database you want to use in config (by default, a `SQLite` database is automatically generated)
 7. Execute `/zh reload` to apply the changes
 8. Execute `/zh admin import YAML` to import your old data into your new database (more details in [`/zh admin import` tutorial](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks#how-to-use-zh-admin-import-))
+
+### How to create a custom localization file ?
+1. Duplicate one of the provided localization file (for example `locale_EN.yml`) and rename the duplicate to a meaningful name corresponding to its target language (for example `locale_JP.yml` for Japanese).
+2. Translate the content of the file in the target language and edit the color codes (for example `<yellow>`) at will, but take care to not remove any flags (for example `<horse>`).
+3. Append the language's code (for example `JP`) to the list of index `Languages.available` in the config. Optionally, replace the default language by the new language's code.
+4. Execute `/zh reload` or restart your server. New players will be using the new language immediately if you have defined it as the default language. Old players will need to execute `/zh settings language JP` to start using the new language.
+5. Take care to keep a copy of the localization file that you used as a base (for example `locale_EN.yml`). You will need to compare its content with that of its new version each time ZHorse is updated. Indeed, it often happens that new lines are added, that indexes are changed and that old lines' flags are removed or added.
 
 ## Common mistakes
 
