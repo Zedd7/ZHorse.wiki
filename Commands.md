@@ -7,14 +7,14 @@ You can create your own alias for all ZHorse commands by using the file `command
 
 | Command | Parameter | Description | Permission |
 |  :---   |   :---    |    :---     |    :---    |
-| /zh&#160;admin | \<option\> \<value1\> [value2] | Manage ZHorse files | zh.admin.* |
+| /zh&#160;admin | \<sub-command\> \<value1\> [value2] | Manage ZHorse files | zh.admin.* |
 | /zh&#160;buy | [horse name] | Buy the horse | zh.buy |
 | /zh&#160;claim | [horse name] | Claim the horse and give it a name | zh.claim |
 | /zh&#160;free | | Release the horse | zh.free |
-| /zh&#160;friend | \<action\> [player] | Manage your friends | zh.friend.* |
+| /zh&#160;friend | \<sub-command\> [player] | Manage your friends | zh.friend.* |
 | /zh&#160;give | [&#x2011;p] \<player\> | Give the horse to another player | zh.give |
 | /zh&#160;heal | | Heal the horse | zh.heal |
-| /zh&#160;help | [#page] | command name] | Display the available commands | zh.help |
+| /zh&#160;help | [#page | command name] | Display the available commands | zh.help |
 | /zh&#160;here | | Teleport the horse to you | zh.here |
 | /zh&#160;info | | Display informations about the horse | zh.info |
 | /zh&#160;kill | | Kill the horse | zh.kill |
@@ -27,7 +27,8 @@ You can create your own alias for all ZHorse commands by using the file `command
 | /zh&#160;sell | [price] | Put the horse up for sale | zh.sell |
 | /zh&#160;settings | \<option\> <value\> | Ajust personal settings | zh.settings.* |
 | /zh&#160;share | | Share the horse with other players | zh.share |
-| /zh&#160;spawn | [variant] [health] [speed] [...] | Spawn a cutom horse | zh.spawn |
+| /zh&#160;spawn | [[-v] variant] [health] [speed] [...] | Spawn a custom horse | zh.spawn |
+| /zh&#160;stable| \<sub-command\> | Manage the horse's stable | zh.stable |
 | /zh&#160;tame | | Tame the horse | zh.tame |
 | /zh&#160;tp | | Teleport you to the horse | zh.tp |
 
@@ -55,6 +56,14 @@ You can create your own alias for all ZHorse commands by using the file `command
 | /zh&#160;settings&#160;language | \<language\> | Define the language of notifications | zh.settings.language |
 | /zh&#160;settings&#160;stats | \<display mode\> | Define horse stats display mode | zh.settings.stats |
 | /zh&#160;settings&#160;swap | \<horse ID 1\> \<horse ID 2\> | Swap two horse IDs | zh.settings.swap |
+
+### `/zh stable` sub-command list
+
+| Sub-command | Parameter | Description | Permission |
+|  :---   |   :---    |    :---     |    :---    |
+| /zh&#160;stable&#160;go | | Define your favorite horse | zh.stable.go |
+| /zh&#160;stable&#160;set | | Define the language of notifications | zh.stable.set |
+| /zh&#160;stable&#160;unset | | Define horse stats display mode | zh.stable.unset |
 
 ## Advanced use
 
