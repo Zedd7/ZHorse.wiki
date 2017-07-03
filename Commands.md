@@ -97,7 +97,8 @@ Another trick is to define a favorite horse ID (`1` by default) by the mean of t
 
 | Command | Effect |
 |   :--   |  :--   |
-| /zh&#160;help&#160;&#x2011;a | Display all commands, including those you don't have access to. |
+| /zh&#160;help&#160;2 | Display the second page of commands you have access to. |
+| /zh&#160;help&#160;&#x2011;a | Display the first page of commands, including those you don't have access to. |
 | /zh&#160;help&#160;&#x2011;p&#160;Z3dd7 | Display all commands Z3dd7 has access to. |
 | /zh&#160;claim | Claim the horse you are mounting and give it a random name. |
 | /zh&#160;claim&#160;Arod | Claim the horse you are mounting and give it the name Arod. |
