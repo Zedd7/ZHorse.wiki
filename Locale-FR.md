@@ -275,7 +275,7 @@ Admin command usages:
 
 Friend command usages:
   add: "<gold>/zh friend add<yellow> (-p) nomJoueur (-a)"
-  list: "<gold>/zh friend list<yellow> (-p) nomJoueur (-a)"
+  list: "<gold>/zh friend list<yellow> (-p nomJoueur) (-a)"
   remove: "<gold>/zh friend remove<yellow> (-p) nomJoueur (-a)"
 
 Settings command usages:
