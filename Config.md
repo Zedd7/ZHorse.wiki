@@ -3,82 +3,110 @@ This is the default config, in the form of which it is automatically generated u
 Its configuration should be self-explanatory but, if you encounter a problem, the solution might be explained in the [Tips & tricks page](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks). Otherwise, feel free to [PM me on Spigot](https://www.spigotmc.org/conversations/add) (search for `Z3dd7`) or [create a new issue](https://github.com/Xibalba/ZHorse/issues/new) !
 
 ```yaml
-Version: 1.6.7
+Version: 1.6.8
 
 Commands:
 
   # The list of ZHorse's commands. You can remove unused commands.
   # Set auto-admin to true to force admin mode for authorized users.
+  # The value of cooldown defines the delay between two executions in seconds.
   # The value of cost defines how much will be charged per use.
 
   admin:
     auto-admin: true
+    cooldown: 0
     cost: 0
   buy:
     auto-admin: false
+    cooldown: 0
     cost: 0
   claim:
     auto-admin: false
+    cooldown: 0
     cost: 0
   free:
     auto-admin: false
+    cooldown: 0
     cost: 0
   friend:
     auto-admin: false
+    cooldown: 0
     cost: 0
   give:
     auto-admin: false
+    cooldown: 0
     cost: 0
   heal:
     auto-admin: false
+    cooldown: 0
     cost: 0
   help:
     auto-admin: false
+    cooldown: 0
     cost: 0
   here:
     auto-admin: true
+    cooldown: 0
     cost: 0
   info:
     auto-admin: false
+    cooldown: 0
     cost: 0
   kill:
     auto-admin: false
+    cooldown: 0
     cost: 0
   list:
     auto-admin: false
+    cooldown: 0
     cost: 0
   lock:
     auto-admin: false
+    cooldown: 0
     cost: 0
   protect:
     auto-admin: false
+    cooldown: 0
     cost: 0
   rename:
     auto-admin: false
+    cooldown: 0
     cost: 0
   reload:
     auto-admin: true
+    cooldown: 0
     cost: 0
   rez:
     auto-admin: false
+    cooldown: 0
     cost: 0
   sell:
     auto-admin: false
+    cooldown: 0
     cost: 0
   settings:
     auto-admin: false
+    cooldown: 0
     cost: 0
   share:
     auto-admin: false
+    cooldown: 0
     cost: 0
   spawn:
     auto-admin: false
+    cooldown: 0
+    cost: 0
+  stable:
+    auto-admin: true
+    cooldown: 0
     cost: 0
   tame:
     auto-admin: false
+    cooldown: 0
     cost: 0
   tp:
     auto-admin: true
+    cooldown: 0
     cost: 0
 
 Databases:
@@ -195,6 +223,7 @@ Languages:
   available:
   - EN
   - FR
+  - DE
   - NL
 
 Protections:
@@ -296,6 +325,10 @@ Settings:
   # Set to -1 for infinite range.
   here-max-range: -1
 
+  # Prevent /zh stable if horse is outside the maximum radius (in blocks).
+  # Set to -1 for infinite range.
+  stable-max-range: -1
+
   # Prevent /zh tp if horse is outside the maximum radius (in blocks).
   # Set to -1 for infinite range.
   tp-max-range: -1
@@ -316,15 +349,6 @@ Settings:
   # Lower values (including 0, to disable) use less space in the database.
   rez-stack-size: 5
 
-  # Set to true to hide all ZHorse messages in chat.
-  mute-console: false
-
-  # Set to true to switch to the teleportation method used in 1.4-.
-  # This is only recommended for servers using plugins that are
-  # incompatible with the new 1.5+ teleportation method.
-  # The new method remove horses and respawn them at destination.
-  use-old-teleport-method: false
-
   # Set to true to make default stats display mode use unrounded horse stats.
   # Does not affect actual horse stats, only apply to /zh spawn and /zh info.
   use-exact-stats: false
@@ -332,6 +356,25 @@ Settings:
   # Set to false to use Bukkit thresholds for horse stats.
   # Does not affect actual horse stats, only apply to /zh spawn and /zh info.
   use-vanilla-stats: true
+
+  # Set to true to switch to the teleportation method used in 1.4-.
+  # This is only recommended for servers using plugins that are
+  # incompatible with the new 1.5+ teleportation method.
+  # The new method remove horses and respawn them at destination.
+  use-old-teleport-method: false
+
+  # Set to true to send all horses whose stable location has not been defined
+  # yet to the location defined by default-stable-location with /zh stable go.
+  use-default-stable: false
+
+  default-stable-location:
+    world: world
+    x: 1
+    y: 64
+    z: -1
+
+  # Set to true to hide all ZHorse messages in chat.
+  mute-console: false
 
 Worlds:
 
