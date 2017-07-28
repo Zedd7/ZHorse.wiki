@@ -61,9 +61,9 @@ You can create your own alias for all ZHorse commands by using the file `command
 
 | Sub-command | Parameter | Description | Permission |
 |  :---   |   :---    |    :---     |    :---    |
-| /zh&#160;stable&#160;go | | Define your favorite horse | zh.stable.go |
-| /zh&#160;stable&#160;set | | Define the language of notifications | zh.stable.set |
-| /zh&#160;stable&#160;unset | | Define horse stats display mode | zh.stable.unset |
+| /zh&#160;stable&#160;go | | Teleport your Horse to your stable | zh.stable.go |
+| /zh&#160;stable&#160;set | | Setting the current location to as your stable location | zh.stable.set |
+| /zh&#160;stable&#160;unset | | Remove your defined stable | zh.stable.unset |
 
 ## Advanced use
 
