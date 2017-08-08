@@ -37,7 +37,7 @@ First, type `/zh help spawn`. A list of horse variants, styles and colors will b
 
 As all arguments are between parenthesis, you can skip or swap any of them. However, if you provide either the health, speed or jump argument, you **must** provide the two colons `::` and insert the desired horse statistic at the adequate position.  \
 Take note that the values of the speed and the jump strength must be given accordingly to the stats display mode that you have chosen with the `/zh settings stats <display mode>` command.  \
-Also, `tamed`, `adult` and `baby` are to be written in full, while `strength` defines how many items a llama chest can hold (see ["Strength"  NBT-tag on Minecraft wiki](http://minecraft.gamepedia.com/Llama#Data_values)). \
+Also, `tamed`, `adult` and `baby` are to be written in full, while `strength` defines how many items a llama chest can hold, meaning you must provide a value between 1 and 5 (see ["Strength"  NBT-tag on Minecraft wiki](http://minecraft.gamepedia.com/Llama#Data_values)). \
 Any argument (including the horse variant) left blank will be chosen randomly.
 
 Let's now take a look at the following valid examples :
