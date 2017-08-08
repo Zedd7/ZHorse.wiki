@@ -11,7 +11,7 @@ You can create your own alias for all ZHorse commands by using the file `command
 | /zh&#160;buy | [horse name] | Buy the horse | zh.buy |
 | /zh&#160;claim | [horse name] | Claim the horse and give it a name | zh.claim |
 | /zh&#160;free | | Release the horse | zh.free |
-| /zh&#160;friend | \<sub-command\> [player] | Manage your friends | zh.friend.* |
+| [/zh&#160;friend](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#what-does-zh-friend-add-z3dd7-do-) | \<sub-command\> [player] | Manage your friends | zh.friend.* |
 | /zh&#160;give | [&#x2011;p] \<player\> | Give the horse to another player | zh.give |
 | /zh&#160;heal | | Heal the horse | zh.heal |
 | /zh&#160;help | [#page | command name] | Display the available commands | zh.help |
@@ -24,10 +24,10 @@ You can create your own alias for all ZHorse commands by using the file `command
 | /zh&#160;reload | | Reload all ZHorse's files | zh.reload |
 | /zh&#160;rename | [horse name] | Rename the horse | zh.rename |
 | /zh&#160;rez | [horse name] | Resurrect the most recently dead horse | zh.rez |
-| /zh&#160;sell | [price] | Put the horse up for sale | zh.sell |
+| [/zh&#160;sell](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-withdraw-a-horse-from-sale-) | [price] | Put the horse up for sale | zh.sell |
 | /zh&#160;settings | \<option\> <value\> | Ajust personal settings | zh.settings.* |
 | /zh&#160;share | | Share the horse with other players | zh.share |
-| /zh&#160;spawn | [[-v] variant] [health] [speed] [...] | Spawn a custom horse | zh.spawn |
+| [/zh&#160;spawn](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-use-zh-spawn-) | [[-v] variant] [health] [speed] [...] | Spawn a custom horse | zh.spawn |
 | /zh&#160;stable| \<sub-command\> | Manage the horse's stable | zh.stable |
 | /zh&#160;tame | | Tame the horse | zh.tame |
 | /zh&#160;tp | | Teleport you to the horse | zh.tp |
@@ -38,7 +38,7 @@ You can create your own alias for all ZHorse commands by using the file `command
 |  :---   |   :---    |    :---     |    :---    |
 | /zh&#160;admin&#160;burial | [&#x2011;p] \<player\> | Clear all dead horses from the database | zh.admin.burial |
 | /zh&#160;admin&#160;clear | [&#x2011;p] \<player\> | Clear a living horse from the database | zh.admin.clear |
-| /zh&#160;admin&#160;import | \<database\> | Import external data in your current database | zh.admin.import |
+| [/zh&#160;admin&#160;import](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-use-zh-admin-import-) | \<database\> | Import external data in your current database | zh.admin.import |
 
 ### `/zh friend` sub-command list
 
