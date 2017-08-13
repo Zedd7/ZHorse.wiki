@@ -1,7 +1,7 @@
 ## Command list
 
 The main ZHorse command is `/zhorse`, for which the alias `/zh` is provided.  \
-You can create your own alias for all ZHorse commands by using the file `commands.yml` provided by Bukkit.
+You can create your own alias for all ZHorse commands by using the file `commands.yml` provided by Bukkit (see [related tutorial](https://bukkit.gamepedia.com/Commands.yml)).
 
 **Legend** : `/zhorse <command> <mandatory parameters> [optional parameters]`
 
