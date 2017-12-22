@@ -117,4 +117,7 @@ If a horse cannot be teleported or spawned (becomes invisible) in a Worldguard r
 If a player is told he cannot dismount a horse, set the concerned region's Worldguard `ride` flag to `allow`.
 
 ### Mount-dismount loop
-If a player tries to mount a locked horse and ends up stucked in an infinite mount-dismount loop, update the plugin HorseTpWithMe.
+If a player tries to mount a locked horse and ends up stucked in an infinite mount-dismount loop, update the plugin [HorseTpWithMe](https://www.spigotmc.org/resources/horsetpwithme.8186/).
+
+### Fluctuating horse speed (swiftness potion bug exploit)
+If mounting or dismounting a horse affects its speed (by a lot if the horse is under a swiftness potion effect), reach out for the developper of [ArmorWeight](https://dev.bukkit.org/projects/armorweight) or adjust ArmorWeight's config.
