@@ -1,7 +1,7 @@
 This is the default content of `locale_DE.yml`, a locale file for the German language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.6.8
+Version: 1.6.9
 
 # Translated by dargndorp & Sanamia
 
