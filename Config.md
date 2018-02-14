@@ -3,7 +3,7 @@ This is the default config, in the form of which it is automatically generated u
 Its configuration should be self-explanatory but, if you encounter a problem, the solution might be explained in the [Tips & tricks page](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks). Otherwise, feel free to [PM me on Spigot](https://www.spigotmc.org/conversations/add) (search for `Z3dd7`) or [create a new issue](https://github.com/Xibalba/ZHorse/issues/new) !
 
 ```yaml
-Version: 1.6.8
+Version: 1.6.9
 
 Commands:
 
