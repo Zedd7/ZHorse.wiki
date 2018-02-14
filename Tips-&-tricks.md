@@ -58,6 +58,11 @@ Let's now take a look at the following valid examples :
 ### How to protect horses against dragon breath ?
 Currently, the protection `DRAGON_BREATH` is available for use in the config but is not used by Bukkit/Spigot. Use `ENTITY` instead.
 
+### How to get rid of claimed horses idling in the spawn or in the wild ?
+On servers on which claimed horses are automatically locked and protected, the spawn or other places of interest can quickly be overcrowded by horses belonging to unconcerned players.  \
+This can be solved by enabling `Settings.send-to-stable-on-owner-logout` and setting `Settings.default-stable-location` in the config.  \
+An additional trick is to enable the config option `Settings.block-leashed-teleport` so that players can avoid unwanted teleportation by leashing their horses to a fence.
+
 ### How to use `/zh admin import` ?
 This command is to used only if you plan to switch to another database (`YAML` to `MySQL` or `SQLite`, `SQLite` to `MySQL`, or `MySQL` to `SQLite`).  \
 The **conflict policy is to ignore changes for already existing records**. Thus, it is not recommended to use this command if your new database is already partially filled after days of use.  \
