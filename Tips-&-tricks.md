@@ -60,7 +60,7 @@ Currently, the protection `DRAGON_BREATH` is available for use in the config but
 
 ### How to get rid of claimed horses idling in the spawn or in the wild ?
 On servers on which claimed horses are automatically locked and protected, the spawn or other places of interest can quickly be overcrowded by horses belonging to unconcerned players.  \
-This can be solved by enabling `Settings.send-to-stable-on-owner-logout` and setting `Settings.default-stable-location` in the config.  \
+This can be solved by enabling `Settings.send-to-stable-on-owner-logout` and defining `Settings.default-stable-location` in the config.  \
 An additional trick is to enable the config option `Settings.block-leashed-teleport` so that players can avoid unwanted teleportation by leashing their horses to a fence.
 
 ### How to use `/zh admin import` ?
