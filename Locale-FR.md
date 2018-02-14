@@ -1,7 +1,7 @@
 This is the default content of `locale_FR.yml`, a locale file for the French language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.6.8
+Version: 1.6.9
 
 # Vous pouvez employer n'importe lequel de ces formats pour les balises de couleur : "&4", <4>, <dark_red>, <DARKRED>.
 # Vous pouvez modifier n'importe quelle ligne dans ce fichier, mais n'ajoutez/retirez AUCUNE balise qui ne soit pas une balise de couleur !
