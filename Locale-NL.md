@@ -1,7 +1,7 @@
 This is the default content of `locale_NL.yml`, a locale file for the Dutch language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.6.8
+Version: 1.6.9
 
 # Translated by Sikatsu1997
 
