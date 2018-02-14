@@ -1,3 +1,10 @@
+## 1.6.9
+* Added the config option 'Settings.send-to-stable-on-owner-logout'.
+* Added the config option 'Settings.allow-taming-of-undead-horse'.
+* Made empty messages not being displayed at all in the chat.
+* Fixed /zh rez not fully restoring the inventory in some cases.
+* Fixed /zh rez <horse name> not registering the new name.
+
 ## 1.6.8
 * Added the complex command '/zh stable'.
 * Added the /zh stable sub-commands 'go', 'set' and 'unset'.
