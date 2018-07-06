@@ -1,7 +1,7 @@
 This is the default content of `locale_DE.yml`, a locale file for the German language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.6.9
+Version: 1.6.10
 
 # Translated by dargndorp & Sanamia
 
@@ -26,7 +26,7 @@ Headers:
   deadHorseListOtherHeader: "<gold><player>s tote Pferde <value> <value>"
   deadHorseListFormat: "<yellow>X<gold> - <yellow><horse><value> <gold>(<yellow><value><gold>)"
   remainingClaimsFormat: "<yellow>(<gold><amount><yellow>/<gold><max><yellow>)"
-  commandWikiHeader: "<green>Wiki: <yellow>https://github.com/Xibalba/ZHorse/wiki/Commands"
+  commandWikiHeader: "<green>Wiki: <yellow>https://github.com/Zedd7/ZHorse/wiki/Commands"
   commandUsageHeader: "<green>Legende: <gold>/command <yellow>Pflichtangaben (optionale Angaben)"
   commandUsageFormat: "<green>Gebrauch: <value>"
   pageNumberFormat: "<yellow>(p. <gold><amount><yellow>/<gold><max><yellow>)"
@@ -63,6 +63,7 @@ Messages:
   horseCleared: "<gold><horse><yellow> wurde aus der Datenbak entfernt."
   horseClearedOther: "<gold><player><yellow>s Pferd <gold><horse><yellow> wurde aus der Datenbank entfernt."
   horseDied: "<gold><horse><yellow> ist qualvoll verstorben."
+  horseEdited: "<yellow>Die Werte von <gold><horse><yellow> wurden geändert."
   horseFreed: "<gold><horse><yellow> wurde die Freiheit geschenkt."
   horseGiven: "<yellow>Du hast <gold><horse><yellow> an <gold><player><yellow> verschenkt."
   horseHealed: "<gold><horse><yellow> ist bei bester Gesundheit."
@@ -70,7 +71,7 @@ Messages:
   horseKilled: "<gold><horse><yellow> wurde gerade durch <gold><player><yellow> getötet."
   horseLeashed: "<gold><horse><yellow> ist an einem Zaun angebunden."
   horseLeashedBy: "<gold><horse><yellow> durch <gold><player><yellow> angebunden."
-  horseLocked: "<gold><horse><yellow> ist jetzt gegen Diebe getötet."
+  horseLocked: "<gold><horse><yellow> ist vor Dieben geschützt."
   horseManuallyTamed: "<yellow>Gratuliere! Du kannst jetzt <gold>/zh claim (name)<yellow> benutzen wenn du willst."
   horseMounted: "<yellow>Du reitest schon auf <gold><horse><yellow>."
   horseMountedBy: "<gold><horse><yellow> wird gerade von <gold><player><yellow> geritten."
@@ -101,9 +102,11 @@ Messages:
   horseUntamed: "<yellow>Pferd erfolgreich verwildert."
   horseWithdrawnFromSale: "<gold><horse><yellow> steht nicht mehr zum Verkauf."
   idsSwapped: "<yellow>Die beiden Pferde-IDs wurden getauscht."
-  invalidPageNumber: "<gold><value><yellow> ist keine gültige Seitennummer."
+  invalidEditArgument: "<gold><value><yellow> ist kein gültiger Parameter für <gold>/zh edit<yellow>."
   invalidHealthArgument: "<yellow>Gesundheit muss zwischen <gold><amount><yellow> und <gold><max><yellow> liegen."
   invalidJumpArgument: "<yellow>Sprungstärke muss zwischen <gold><amount><yellow> und <gold><max><yellow> liegen."
+  invalidPageNumber: "<gold><value><yellow> ist keine gültige Seitennummer."
+  invalidSpawnArgument: "<gold><value><yellow> ist kein gültiger Parameter für <gold>/zh spawn<yellow>."
   invalidSpeedArgument: "<yellow>Geschwindigkeit muss zwischen <gold><amount><yellow> und <gold><max><yellow> liegen."
   invalidStrengthArgument: "<yellow>Lamastärke muss zwischen <gold><amount><yellow> und <gold><max><yellow> liegen."
   languageAlreadyUsed: "<yellow>Du benutzt bereits die Sprache <gold><lang><yellow>."
@@ -157,7 +160,6 @@ Messages:
   unknownHorseNameOther: "<gold><player><yellow> besitzt kein Pferd namens <gold><horse><yellow>."
   unknownLanguage: "<gold><lang><yellow> ist keine unterstützte Sprache. Bitte wähle eine der folgenden: <value>"
   unknownPlayer: "<gold><player><yellow> ist kein registrierter Spieler."
-  unknownSpawnArgument: "<gold><value><yellow> ist kein gültiger Parameter für <gold>/zh spawn<yellow>."
   unknownStatsDisplayMode: "<yellow>Dies ist kein gültiger Anzeigemodus. Bitte wähle einen der folgenden: <value>"
   unknownSubCommand: "<gold><value><yellow> ist kein gültiger Unterbefehl für /zh <value>."
   unknownVariant: "<gold><value><yellow> ist keine Pferdevariant. Bitte wähle eine der folgenden: <value>"
@@ -169,7 +171,7 @@ Economy:
   unaffordableColor: "<red>"
   commandCost: " (<currency><amount>)"
   commandPaid: "<yellow>Dieser Befehl kostet dich <gold><currency><amount><yellow>."
-  currencySymbol: "$"
+  currencySymbol: "€"
   horsePrice: "<green> <currency><amount>"
   notEnoughMoney: "<yellow>Du hast <gold><currency><amount><yellow> nicht."
 
@@ -201,6 +203,7 @@ Command descriptions:
   admin: "<gold>/zh admin<gray>: <yellow>ZHorse-Dateien verwalten."
   buy: "<gold>/zh buy<gray>: <yellow>Pferd kaufen."
   claim: "<gold>/zh claim<gray>: <yellow>Pferd claimen."
+  edit: "<gold>/zh edit<gray>: <yellow>Bearbeite die Werte des Pferdes."
   free: "<gold>/zh free<gray>: <yellow>Pferd freilassen."
   friend: "<gold>/zh friend<gray>: <yellow>Freunde verwalten."
   give: "<gold>/zh give<gray>: <yellow>Das Pferd einem anderen Spieler geben."
@@ -248,6 +251,7 @@ Command usages:
   admin: "<gold>/zh admin<yellow> sub-command value1 (value2)"
   buy: "<gold>/zh buy<yellow> (horseName) (-i horseID) (-p playerName) (-a)"
   claim: "<gold>/zh claim<yellow> (horseName) (-i horseID) (-p playerName) (-a)"
+  edit: "<gold>/zh edit<yellow> ('tamed') ('adult' | 'baby') (health):(speed%):(jump%)"
   free: "<gold>/zh free<yellow> (-i horseID) (-p playerName) (-a)"
   friend: "<gold>/zh friend<yellow> sub-command (value)"
   give: "<gold>/zh give<yellow> (-i horseID) (-p) playerName (-a)"
