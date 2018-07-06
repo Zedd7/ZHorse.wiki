@@ -1,7 +1,7 @@
 This is the default content of `locale_FR.yml`, a locale file for the French language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.6.9
+Version: 1.6.10
 
 # Vous pouvez employer n'importe lequel de ces formats pour les balises de couleur : "&4", <4>, <dark_red>, <DARKRED>.
 # Vous pouvez modifier n'importe quelle ligne dans ce fichier, mais n'ajoutez/retirez AUCUNE balise qui ne soit pas une balise de couleur !
@@ -24,7 +24,7 @@ Headers:
   deadHorseListOtherHeader: "<gold>Chevaux morts de <player> <value> <value>"
   deadHorseListFormat: "<yellow>X<gold> - <yellow><horse><value> <gold>(<yellow><value><gold>)"
   remainingClaimsFormat: "<yellow>(<gold><amount><yellow>/<gold><max><yellow>)"
-  commandWikiHeader: "<green>Wiki : <yellow>https://github.com/Xibalba/ZHorse/wiki/Commands"
+  commandWikiHeader: "<green>Wiki : <yellow>https://github.com/Zedd7/ZHorse/wiki/Commands"
   commandUsageHeader: "<green>Légende : <gold>/commande <yellow>paramObligatoires (paramOptionels)"
   commandUsageFormat: "<green>Utilisation : <value>"
   pageNumberFormat: "<yellow>(p. <gold><amount><yellow>/<gold><max><yellow>)"
@@ -61,6 +61,7 @@ Messages:
   horseCleared: "<gold><horse><yellow> a été supprimé de la base de données."
   horseClearedOther: "<gold><horse><yellow> appartenant à <gold><player><yellow> a été supprimé de la base de données."
   horseDied: "<gold><horse><yellow> est mort dans d'atroces souffrances."
+  horseEdited: "<yellow>Les statistiques de <gold><horse><yellow> ont été modifiées."
   horseFreed: "<yellow>Sa liberté a été rendue à <gold><horse><yellow>."
   horseGiven: "<yellow>Vous avez offert <gold><horse><yellow> à <gold><player><yellow>."
   horseHealed: "<gold><horse><yellow> a été totalement soigné."
@@ -99,13 +100,13 @@ Messages:
   horseUntamed: "<yellow>Ce cheval est revenu à la vie sauvage."
   horseWithdrawnFromSale: "<gold><horse><yellow> a été retiré de la vente."
   idsSwapped: "<yellow>Les deux IDs de cheval ont été échangés."
-  invalidPageNumber: "<gold><value><yellow> n'est pas un numéro de page valide."
+  invalidEditArgument: "<gold><value><yellow> n'est pas un argument valide pour /zh edit."
   invalidHealthArgument: "<yellow>La vie doit être comprise entre <gold><amount><yellow> et <gold><max><yellow>."
   invalidJumpArgument: "<yellow>La force de saut doit être comprise entre <gold><amount><yellow> et <gold><max><yellow>."
+  invalidPageNumber: "<gold><value><yellow> n'est pas un numéro de page valide."
+  invalidSpawnArgument: "<gold><value><yellow> n'est pas un argument valide pour /zh spawn."
   invalidSpeedArgument: "<yellow>La vitesse doit être comprise entre <gold><amount><yellow> et <gold><max><yellow>."
   invalidStrengthArgument: "<yellow>La force du lama doit être comprise entre <gold><amount><yellow> et <gold><max><yellow>."
-  livingHorsesCleared: "<yellow>Vos chevaux vivants ont été supprimés de la base de données."
-  livingHorsesClearedOther: "<yellow>Les chevaux vivants de <gold><player><yellow> ont été supprimés de la base de données."
   languageAlreadyUsed: "<yellow>Vous utilisez déjà la langue <gold><lang><yellow>."
   languageAlreadyUsedOther: "<gold><player><yellow> utilise déjà la langue <gold><lang><yellow>."
   languageSet: "<yellow>Vous utilisez maintenant la langue <gold><lang><yellow>."
@@ -114,6 +115,8 @@ Messages:
   listHorseStyle: "<yellow>Style des chevaux: <value>"
   listHorseVariant: "<yellow>Variante: <value>"
   listLlamaColor: "<yellow>Couleur des lamas: <value>"
+  livingHorsesCleared: "<yellow>Vos chevaux vivants ont été supprimés de la base de données."
+  livingHorsesClearedOther: "<yellow>Les chevaux vivants de <gold><player><yellow> ont été supprimés de la base de données."
   missingArguments: "<yellow>Nombre d'arguments incorrect. Faites comme suit :"
   missingDatabase: "<yellow>Vous devez fournir une base de données. Veuillez utiliser l'une des suivantes : <value>"
   missingHorseId: "<yellow>Vous devez fournir un ID, veuillez taper /zh list et choisissez un ID."
@@ -123,8 +126,8 @@ Messages:
   missingPermissionOther: "<gold><player><yellow> n'a pas la permission <gold><perm><yellow>."
   missingStatsDisplayMode: "<yellow>Vous devez fournir un mode d'affichage pour les stats. Veuillez utiliser l'un des suivants : <value><yellow>."
   missingTarget: "<yellow>Vous devez fournir un nom de joueur."
-  noHorseOwned: "<yellow>Vous ne possédez aucun cheval mort. <value>"
-  noHorseOwnedOther: "<gold><player><yellow> ne possède aucun cheval mort. <value>"
+  noDeadHorseOwned: "<yellow>Vous ne possédez aucun cheval mort. <value>"
+  noDeadHorseOwnedOther: "<gold><player><yellow> ne possède aucun cheval mort. <value>"
   noFriend: "<yellow>Vous n'avez aucun ami."
   noFriendOther: "<gold><player><yellow> n'a aucun ami."
   noFriendReverse: "<yellow>Personne ne vous a ajouté en tant qu'ami."
@@ -155,7 +158,6 @@ Messages:
   unknownHorseNameOther: "<gold><player><yellow> ne possède aucun cheval nommé <gold><horse><yellow>."
   unknownLanguage: "<gold><lang><yellow> n'est pas une langue supportée. Veuillez utiliser l'une des suivantes : <value>"
   unknownPlayer: "<gold><player><yellow> n'est pas un joueur enregistré."
-  unknownSpawnArgument: "<gold><value><yellow> n'est pas un argument valide pour /zh spawn."
   unknownStatsDisplayMode: "<yellow>Ceci n'est pas un mode d'affichage supporté. Veuillez utiliser l'un des suivants : <value>"
   unknownSubCommand: "<gold><value><yellow> n'est pas une sous-commande de /zh <value>."
   unknownVariant: "<gold><value><yellow> n'est pas une variante de cheval. Veuillez utiliser l'une des suivantes : <value>"
@@ -199,6 +201,7 @@ Command descriptions:
   admin: "<gold>/zh admin<gray>: <yellow>Gère les fichiers de ZHorse."
   buy: "<gold>/zh buy<gray>: <yellow>Achète le cheval."
   claim: "<gold>/zh claim<gray>: <yellow>Revendique le cheval."
+  edit: "<gold>/zh edit<gray>: <yellow>Modifie les statistiques du cheval."
   free: "<gold>/zh free<gray>: <yellow>Relâche le cheval."
   friend: "<gold>/zh friend<gray>: <yellow>Gère les amis."
   give: "<gold>/zh give<gray>: <yellow>Donne le cheval à un autre joueur."
@@ -246,6 +249,7 @@ Command usages:
   admin: "<gold>/zh admin<yellow> sous-commande valeur1 (valeur2)"
   buy: "<gold>/zh buy<yellow> (nomCheval) (-i chevalID) (-p nomJoueur) (-a)"
   claim: "<gold>/zh claim<yellow> (nomCheval) (-i chevalID) (-p nomJoueur) (-a)"
+  edit: "<gold>/zh edit<yellow> ('tamed') ('adult' | 'baby') (vie):(vitesse%):(saut%)"
   free: "<gold>/zh free<yellow> (-i chevalID) (-p nomJoueur) (-a)"
   friend: "<gold>/zh friend<yellow> sous-commande (valeur)"
   give: "<gold>/zh give<yellow> (-i chevalID) (-p) nomJoueur (-a)"
