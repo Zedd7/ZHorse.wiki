@@ -1,3 +1,10 @@
+## 1.6.10
+* Updated to Spigot 1.13.0.
+* Added the command /zh rez.
+* Added Spanish localization file. (thanks to Abrahan)
+* Added Hungarian localization file. (thanks to montlikadani)
+* Fixed possible database corruption of 1.6.9.
+
 ## 1.6.9
 * Added the config option 'Settings.send-to-stable-on-owner-logout'.
 * Added the config option 'Settings.allow-taming-of-undead-horse'.
