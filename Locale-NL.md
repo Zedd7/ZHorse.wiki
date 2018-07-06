@@ -1,7 +1,7 @@
 This is the default content of `locale_NL.yml`, a locale file for the Dutch language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.6.9
+Version: 1.6.10
 
 # Translated by Sikatsu1997
 
@@ -26,7 +26,7 @@ Headers:
   deadHorseListOtherHeader: "<gold><player>'s overleden paarden <value> <value>"
   deadHorseListFormat: "<yellow>X<gold> - <yellow><horse><value> <gold>(<yellow><value><gold>)"
   remainingClaimsFormat: "<yellow>(<gold><amount><yellow>/<gold><max><yellow>)"
-  commandWikiHeader: "<green>Wiki : <yellow>https://github.com/Xibalba/ZHorse/wiki/Commands"
+  commandWikiHeader: "<green>Wiki : <yellow>https://github.com/Zedd7/ZHorse/wiki/Commands"
   commandUsageHeader: "<green>Legende : <gold>/command <yellow>verplichtVeld (optioneelVeld)"
   commandUsageFormat: "<green>Gebruik : <value>"
   pageNumberFormat: "<yellow>(p. <gold><amount><yellow>/<gold><max><yellow>)"
@@ -63,6 +63,7 @@ Messages:
   horseCleared: "<gold><horse><yellow> is gewist uit de database."
   horseClearedOther: "<gold><player><yellow>'s <gold><horse><yellow> is gewist uit de database."
   horseDied: "<gold><horse><yellow> is net een pijnlijke dood gestorven."
+  horseEdited: "<yellow>Statestieken van <gold><horse><yellow> zijn veranderd."
   horseFreed: "<yellow>Je hebt de vrijheid geschonken aan <gold><horse><yellow>."
   horseGiven: "<yellow>Je hebt <gold><horse><yellow> aan <gold><player><yellow> gegeven."
   horseHealed: "<gold><horse><yellow> is volledig genezen."
@@ -101,9 +102,11 @@ Messages:
   horseUntamed: "<yellow>Het paard is succesvol verwijderd."
   horseWithdrawnFromSale: "<gold><horse><yellow> is teruggetrokken van verkoop."
   idsSwapped: "<yellow>De twee paard ID's zijn verwisseld."
-  invalidPageNumber: "<gold><value><yellow> is geen geldig pagina nummer."
+  invalidEditArgument: "<gold><value><yellow> is geen geldig argument voor /zh edit."
   invalidHealthArgument: "<yellow>Het aantal levens moet tussen <gold><amount><yellow> en <gold><max><yellow> zijn."
   invalidJumpArgument: "<yellow>De spring kracht moet tussen <gold><amount><yellow> en <gold><max><yellow> zijn."
+  invalidPageNumber: "<gold><value><yellow> is geen geldig pagina nummer."
+  invalidSpawnArgument: "<gold><value><yellow> is geen geldig argument voor /zh spawn."
   invalidSpeedArgument: "<yellow>De snelheid moet tussen <gold><amount><yellow> en <gold><max><yellow> zijn."
   invalidStrengthArgument: "<yellow>De lama kracht moet tussen <gold><amount><yellow> en <gold><max><yellow> zijn."
   languageAlreadyUsed: "<yellow>Je gebruikt de <gold><lang><yellow>taal al."
@@ -157,7 +160,6 @@ Messages:
   unknownHorseNameOther: "<gold><player><yellow> heeft geen paard met de naam <gold><horse><yellow>."
   unknownLanguage: "<yellow>De taal <gold><lang><yellow> is niet ondersteund. Gebruik a.u.b. een van de volgende : <value>"
   unknownPlayer: "<gold><player><yellow> is niet geregistreerd."
-  unknownSpawnArgument: "<gold><value><yellow> is geen geldig argument voor /zh spawn."
   unknownStatsDisplayMode: "<yellow>Deze weergavemodus word niet ondersteund. Gebruik één van de volgende : <value>"
   unknownSubCommand: "<gold><value><yellow> is geen /zh <value> sub-commando."
   unknownVariant: "<gold><value><yellow> is geen paard variant. Gebruik a.u.b. één van de volgende : <value>"
@@ -201,6 +203,7 @@ Command descriptions:
   admin: "<gold>/zh admin<gray>: <yellow>Beheer ZHorse bestanden."
   buy: "<gold>/zh buy<gray>: <yellow>Koop het paard."
   claim: "<gold>/zh claim<gray>: <yellow>Claim een paard."
+  edit: "<gold>/zh edit<gray>: <yellow>Verander statestieken van het paard."
   free: "<gold>/zh free<gray>: <yellow>Laat een paard vrij."
   friend: "<gold>/zh friend<gray>: <yellow>Vrienden beheren."
   give: "<gold>/zh give<gray>: <yellow>Geef een paard aan een andere speler."
@@ -248,6 +251,7 @@ Command usages:
   admin: "<gold>/zh admin<yellow> sub-commando value1 (value2)"
   buy: "<gold>/zh buy<yellow> (paardNaam) (-i paardID) (-p spelerNaam) (-a)"
   claim: "<gold>/zh claim<yellow> (paardNaam) (-i paardID) (-p spelerNaam) (-a)"
+  edit: "<gold>/zh edit<yellow> ('tamed') ('adult' | 'baby') (levens):(snelheid%):(springkracht%)"
   free: "<gold>/zh free<yellow> (-i paardID) (-p spelerNaam) (-a)"
   friend: "<gold>/zh friend<yellow> sub-commando (value)"
   give: "<gold>/zh give<yellow> (-i paardID) (-p) spelerNaam (-a)"
