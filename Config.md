@@ -3,7 +3,12 @@ This is the default config, in the form of which it is automatically generated u
 Its configuration should be self-explanatory but, if you encounter a problem, the solution might be explained in the [Tips & tricks page](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks). Otherwise, feel free to [PM me on Spigot](https://www.spigotmc.org/conversations/add) (search for `Z3dd7`) or [create a new issue](https://github.com/Xibalba/ZHorse/issues/new) !
 
 ```yaml
-Version: 1.6.9
+Version: 1.6.10
+
+# Please make sure to visit ZHorse's wiki if you encounter any issue: https://github.com/Zedd7/ZHorse/wiki/Commands
+# Commands usage tutorial: https://github.com/Zedd7/ZHorse/wiki/Commands
+# Permissions assignation tutorial: https://github.com/Zedd7/ZHorse/wiki/Permissions
+# Tips and tricks: tips: https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks
 
 Commands:
 
@@ -21,6 +26,10 @@ Commands:
     cooldown: 0
     cost: 0
   claim:
+    auto-admin: false
+    cooldown: 0
+    cost: 0
+  edit:
     auto-admin: false
     cooldown: 0
     cost: 0
@@ -137,8 +146,8 @@ Groups:
   # Following formats are available : "&4", <4>, <dark_red>, <DARKRED>.
   # Set color-bypass to allow color tags in horse names.
   # The value of claims-limit defines how much horses a player can claim.
-  # The permission is optional if the group is defined in a perms plugin.
-  # Membership of the group is simulated for whoever has the permission.
+  # Assign and define the permission only if the group is not defined in a perms plugin.
+  # Membership of the (fake) group is simulated for whoever has the permission.
 
   visitor:
     color: <f>
@@ -224,7 +233,9 @@ Languages:
   - EN
   - FR
   - DE
+  - ES
   - NL
+  - HU
 
 Protections:
 
@@ -390,7 +401,7 @@ Worlds:
   # The list of worlds that ZHorse can interact with.
   # Set enabled to false to disable ZHorse in a world.
   # Any world not listed here will be disabled.
-  # Set crossable to false to disable /zh tp and /zh here in a world.
+  # Set crossable to false to disable /zh tp, /zh here and /zh tame in a world.
 
   world:
     enabled: true
