@@ -10,6 +10,7 @@ You can create your own alias for all ZHorse commands by using the file `command
 | /zh&#160;admin | \<sub-command\> \<value1\> [value2] | Manage ZHorse files | zh.admin.* |
 | /zh&#160;buy | [horse name] | Buy the horse | zh.buy |
 | /zh&#160;claim | [horse name] | Claim the horse and give it a name | zh.claim |
+| /zh&#160;edit | [health] [speed] [...] | Edit statistics of the horse | zh.edit |
 | /zh&#160;free | | Release the horse | zh.free |
 | [/zh&#160;friend](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#what-does-zh-friend-add-z3dd7-do-) | \<sub-command\> [player] | Manage your friends | zh.friend.* |
 | /zh&#160;give | [&#x2011;p] \<player\> | Give the horse to another player | zh.give |
