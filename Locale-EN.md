@@ -1,7 +1,7 @@
 This is the default content of `locale_EN.yml`, a locale file for the English language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.6.9
+Version: 1.6.10
 
 # You can use any of the following color flag formats : "&4", <4>, <dark_red>, <DARKRED>.
 # You can rework any message in this file but DO NOT add/remove flags that are not color flags !
@@ -24,7 +24,7 @@ Headers:
   deadHorseListOtherHeader: "<gold><player>'s dead horses <value> <value>"
   deadHorseListFormat: "<yellow>X<gold> - <yellow><horse><value> <gold>(<yellow><value><gold>)"
   remainingClaimsFormat: "<yellow>(<gold><amount><yellow>/<gold><max><yellow>)"
-  commandWikiHeader: "<green>Wiki: <yellow>https://github.com/Xibalba/ZHorse/wiki/Commands"
+  commandWikiHeader: "<green>Wiki: <yellow>https://github.com/Zedd7/ZHorse/wiki/Commands"
   commandUsageHeader: "<green>Legend: <gold>/command <yellow>mandatoryParams (optionalParams)"
   commandUsageFormat: "<green>Usage: <value>"
   pageNumberFormat: "<yellow>(p. <gold><amount><yellow>/<gold><max><yellow>)"
@@ -61,6 +61,7 @@ Messages:
   horseCleared: "<gold><horse><yellow> has been cleared from the database."
   horseClearedOther: "<gold><player><yellow>'s <gold><horse><yellow> has been cleared from the database."
   horseDied: "<gold><horse><yellow> just died in agony."
+  horseEdited: "<yellow>Statistics of <gold><horse><yellow> have been edited."
   horseFreed: "<yellow>Freedom was given to <gold><horse><yellow>."
   horseGiven: "<yellow>You gave <gold><horse><yellow> to <gold><player><yellow>."
   horseHealed: "<gold><horse><yellow> has been fully healed."
@@ -99,9 +100,11 @@ Messages:
   horseUntamed: "<yellow>Horse successfully untamed."
   horseWithdrawnFromSale: "<gold><horse><yellow> has been withdrawn from sale."
   idsSwapped: "<yellow>The two horse IDs have been swapped."
-  invalidPageNumber: "<gold><value><yellow> is not a valid page number."
+  invalidEditArgument: "<gold><value><yellow> is not a valid argument for /zh edit."
   invalidHealthArgument: "<yellow>The health must be between <gold><amount><yellow> and <gold><max><yellow>."
   invalidJumpArgument: "<yellow>The jump strength must be between <gold><amount><yellow> and <gold><max><yellow>."
+  invalidPageNumber: "<gold><value><yellow> is not a valid page number."
+  invalidSpawnArgument: "<gold><value><yellow> is not a valid argument for /zh spawn."
   invalidSpeedArgument: "<yellow>The speed must be between <gold><amount><yellow> and <gold><max><yellow>."
   invalidStrengthArgument: "<yellow>The llama strength must be between <gold><amount><yellow> and <gold><max><yellow>."
   languageAlreadyUsed: "<yellow>You are already using the language <gold><lang><yellow>."
@@ -155,7 +158,6 @@ Messages:
   unknownHorseNameOther: "<gold><player><yellow> doesn't own any horses named <gold><horse><yellow>."
   unknownLanguage: "<gold><lang><yellow> is not a supported language. Please use one the following: <value>"
   unknownPlayer: "<gold><player><yellow> is not a registered player."
-  unknownSpawnArgument: "<gold><value><yellow> is not a valid argument for /zh spawn."
   unknownStatsDisplayMode: "<yellow>This is not a supported display mode. Please use one the following: <value>"
   unknownSubCommand: "<gold><value><yellow> is not a /zh <value> sub-command."
   unknownVariant: "<gold><value><yellow> is not a horse variant. Please use one the following: <value>"
@@ -199,6 +201,7 @@ Command descriptions:
   admin: "<gold>/zh admin<gray>: <yellow>Manage ZHorse files."
   buy: "<gold>/zh buy<gray>: <yellow>Buy the horse."
   claim: "<gold>/zh claim<gray>: <yellow>Claim the horse."
+  edit: "<gold>/zh edit<gray>: <yellow>Edit statistics of the horse."
   free: "<gold>/zh free<gray>: <yellow>Release the horse."
   friend: "<gold>/zh friend<gray>: <yellow>Manage friends."
   give: "<gold>/zh give<gray>: <yellow>Give the horse to another player."
@@ -246,6 +249,7 @@ Command usages:
   admin: "<gold>/zh admin<yellow> sub-command value1 (value2)"
   buy: "<gold>/zh buy<yellow> (horseName) (-i horseID) (-p playerName) (-a)"
   claim: "<gold>/zh claim<yellow> (horseName) (-i horseID) (-p playerName) (-a)"
+  edit: "<gold>/zh edit<yellow> ('tamed') ('adult' | 'baby') (health):(speed%):(jump%)"
   free: "<gold>/zh free<yellow> (-i horseID) (-p playerName) (-a)"
   friend: "<gold>/zh friend<yellow> sub-command (value)"
   give: "<gold>/zh give<yellow> (-i horseID) (-p) playerName (-a)"
