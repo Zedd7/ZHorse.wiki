@@ -1,7 +1,7 @@
 This is the default content of `locale_HU.yml`, a locale file for the Hungarian language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.6.10
+Version: 1.7.1
 
 # Translated by montlikadani
 
