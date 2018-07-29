@@ -1,5 +1,7 @@
-## 1.6.10
-* Updated to Spigot 1.13.0.
+## 1.7.1
+* Updated to Spigot 1.13.
+
+## 1.7.0
 * Added the command /zh rez.
 * Added Spanish localization file. (thanks to Abrahan)
 * Added Hungarian localization file. (thanks to montlikadani)
