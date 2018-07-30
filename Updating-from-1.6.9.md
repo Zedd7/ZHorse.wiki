@@ -3,8 +3,9 @@
 
 ### What you need to know
 
-Update 1.6.9 contained a bug which prevented horses from being properly cleared from database (when using `/zh free`, `/zh kill`, `zh admin clear` or when the horse died). Note that the bug only occurred if you had ZHorse installed in a previous version (1.6.8-). If you started using ZHorse or have reset it under 1.6.9, you can forget about this warning. 
-The result is that any horse which should have been removed from database under this version now has its database files corrupted. In practice, other horses are still functional and protected by ZHorse but commands reading the statistics of a corrupted horse (such as `/zh list`) will crash.
+Update 1.6.9 contained a bug which prevented horses from being properly cleared from database (when using `/zh free`, `/zh kill`, `zh admin clear` or when the horse died). Note that the bug only occurred if you had ZHorse installed in a previous version (1.6.8-). If you started using ZHorse or have reset it under 1.6.9, you can forget about this warning.
+
+The result of the bug is that any horse which should have been removed from database under this version now has its database files corrupted. In practice, other horses are still functional and protected by ZHorse but commands reading the statistics of a corrupted horse (such as `/zh list`) will crash.
 
 If you want to find which horse has been corrupted, you must either:
 * execute `/zh list -p <player name>` for each player and find out which execution crashes.
