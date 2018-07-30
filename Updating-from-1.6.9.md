@@ -13,7 +13,7 @@ If you want to find which horse has been corrupted, you must either:
 
 ### What changes with 1.7+
 
-The plugin now contains a SQL patch which removes the abandoned table `inventory_item`. The later will no longer make ZHorse commands crash halfway for a foreign key constraint violation.
+The plugin now contains a SQL patch which removes the abandoned table `inventory_item`. The later will no longer make ZHorse commands crash halfway due to a foreign key constraint violation.
 
 ### How to fix corrupted horses
 
