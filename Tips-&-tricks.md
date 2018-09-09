@@ -64,7 +64,7 @@ This can be solved by enabling `Settings.send-to-stable-on-owner-logout` and def
 An additional trick is to enable the config option `Settings.block-leashed-teleport` so that players can avoid unwanted teleportation by leashing their horses to a fence.
 
 ### How to use `/zh admin import` ?
-This command is to used only if you plan to switch to another database (`YAML` to `MySQL` or `SQLite`, `SQLite` to `MySQL`, or `MySQL` to `SQLite`).  \
+This command is to be used only if you plan to switch to another database (`YAML` to `MySQL` or `SQLite`, `SQLite` to `MySQL`, or `MySQL` to `SQLite`).  \
 The **conflict policy is to ignore changes for already existing records**. Thus, it is not recommended to use this command if your new database is already partially filled after days of use.  \
 If ZHorse is not already using the new database, you must configure the config to do so and execute `/zh reload` to apply the changes.
 Then, execute `/zh admin import <old database>` to automatically import your old data into your new database.
@@ -79,6 +79,9 @@ Since version 1.6.0 `YAML` databases are no longer supported. `MySQL` (complex b
 6. Configure the parameters for the database you want to use in config (by default, a `SQLite` database is automatically generated)
 7. Execute `/zh reload` to apply the changes
 8. Execute `/zh admin import YAML` to import your old data into your new database (more details in [`/zh admin import` tutorial](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks#how-to-use-zh-admin-import-))
+
+### How to upgrade from 1.6.9 to 1.7.0+ ?
+In version 1.6.9, a bug caused cleared (freed, dead or removed) horses' owner entry in the database to be partially corrupted. This is now fixed as of version 1.7.0 but may require some maintenance from you. Please find all necessary informations [here](https://github.com/Zedd7/ZHorse/wiki/Updating-from-1.6.9).
 
 ### How to create a custom localization file ?
 1. Duplicate one of the provided localization file (for example `locale_EN.yml`) and rename the duplicate to a meaningful name corresponding to its target language (for example `locale_JP.yml` for Japanese).
