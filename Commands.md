@@ -15,7 +15,7 @@ You can create your own alias for all ZHorse commands by using the file `command
 | [/zh&#160;friend](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#what-does-zh-friend-add-z3dd7-do-) | \<sub-command\> [player] | Manage your friends | zh.friend.* | No |
 | /zh&#160;give | [&#x2011;p] \<player\> | Give the horse to another player | zh.give | No |
 | /zh&#160;heal | | Heal the horse | zh.heal | No |
-| /zh&#160;help | [#page | command name] | Display the available commands | zh.help | Yes |
+| /zh&#160;help | [#page \| command name] | Display the available commands | zh.help | Yes |
 | /zh&#160;here | | Teleport the horse to you | zh.here | No |
 | /zh&#160;info | | Display informations about the horse | zh.info | No |
 | /zh&#160;kill | | Kill the horse | zh.kill | No |
