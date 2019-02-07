@@ -1,3 +1,15 @@
+## 1.8.0 (Bukkit/Spigot/Paper 1.13.2)
+* Updated for Spigot 1.13.2.
+* Updated for Vault 1.7.x.
+* Made all database updates asynchronous.
+* Made all heavy-hitting features asynchronous (chunk monitoring, auto-stable).
+* Added /zh help to the list of commands executable from the console
+* Made /zh heal and /zh edit update horse_stats table after execution.
+* Made SQL queries being logged to console in case of SQLException.
+* Fixed dead horses resurrecting with id 0 when all other registered horses were also dead.
+* Fixed typos in config.yml.
+* Added comments in config.yml.
+
 ## 1.7.1 (Bukkit/Spigot/Paper 1.13.0)
 * Updated to Bukkit/Spigot/Paper 1.13.
 
