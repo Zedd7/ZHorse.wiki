@@ -1,5 +1,5 @@
 ## 1.7.1
-* Updated to Spigot 1.13.
+* Updated to Bukkit/Spigot/Paper 1.13.
 
 ## 1.7.0
 * Added the command /zh rez.
@@ -36,7 +36,7 @@
 * Added bStats chart Average horse count per owner.
 
 ## 1.6.7
-* Updated to Spigot 1.12.0.
+* Updated to Bukkit/Spigot/Paper 1.12.0.
 * Added the command /zh rez.
 * Added config option Settings.rez-stack-size.
 * Added config option Settings.restore-inventory.
@@ -97,7 +97,7 @@ else's horse.
 * Replaced MCStats by bStats.
 
 ## 1.6.4
-* Updated to Spigot 1.11.2.
+* Updated to Bukkit/Spigot/Paper 1.11.2.
 * Made horses stats and inventory being registered and updated in database.
 * Made missing horses being re-spawned at their last known location (with identical stats and inventory).
 * Added config option Databases.mysql-config.table-prefix.
@@ -116,7 +116,7 @@ else's horse.
 * Fixed /zh free not removing lost horses from the database.
 
 ## 1.6.2
-* Updated to Bukkit/Spigot 1.11.0.
+* Updated to Bukkit/Spigot/Paper 1.11.0.
 * Fixed incompatibilities with 1.11.0.
 * Added llamas support for all commands.
 * Added chest size to /zh info.
@@ -134,7 +134,7 @@ else's horse.
 * Fixed -a mode not bypassing the group color in horse names.
 
 ## 1.6.0
-* Updated to Bukkit/Spigot 1.10.2.
+* Updated to Bukkit/Spigot/Paper 1.10.2.
 * Added MySQL database support.
 * Added SQLite database support.
 * Dropped YAML database support.
@@ -147,13 +147,13 @@ else's horse.
 * Now allowing /zh here even if horse's world in not crossable (player's world must always be).
 
 ## 1.5.2
-* Updated to Bukkit/Spigot 1.10.0.
+* Updated to Bukkit/Spigot/Paper 1.10.0.
 * Reduced overall disk usage
 * Made horse's location being updated when they are loaded.
 * New attempt to fix the bugs (horse missing/duplicated) caused by bukkit.
 
 ## 1.5.1
-* Updated to Bukkit/Spigot 1.9.4.
+* Updated to Bukkit/Spigot/Paper 1.9.4.
 * Made teleported horses duplicates become invisible for 3s and then killed if still spawned.
 * Fixed the bug freezing horses when a player is kicked from their back.
 * Removed the case sensitivity for group names in config.
@@ -161,7 +161,7 @@ else's horse.
 * Renamed group default to visitor in config.
 
 ## 1.5.0
-* Updated to Bukkit/Spigot 1.9.2.
+* Updated to Bukkit/Spigot/Paper 1.9.2.
 * Added the command "/zh spawn".
 * Added the list of variants, styles and colors to "/zh help spawn".
 * Added the permissions "zh.spawn", "zh.spawn.admin" and "zh.spawn.free".
@@ -197,7 +197,7 @@ else's horse.
 * Fixed horses not being removed properly
 
 ## 1.4.2
-* Updated to Bukkit/Spigot 1.9.0.
+* Updated to Bukkit/Spigot/Paper 1.9.0.
 * Multiple performance improvements (by Schneidertm).
 
 ## 1.4.1
@@ -266,20 +266,20 @@ else's horse.
 ## 1.2.2
 * Added surrogate permission to groups in config.
 
-## 1.2.1
+## 1.2.1 (Bukkit/Spigot 1.8.3)
 * Updated to Bukkit/Spigot 1.8.3.
 * Updated to Vault 1.5.3.
 * Added claim on tame feature (request of Nugget24).
 
-## 1.2.0
+## 1.2.0 (Bukkit/Spigot 1.8.1)
 * Replaced all '%s' and color codes by keywords in locale files.
 * Added support for various color format in config et locale files.
 
-## 1.1.1
+## 1.1.1 (Bukkit/Spigot 1.8.1)
 * Now using Files instead of Strings for filepaths. This should fix most (if not all) of cases where ZHorse's files could * not be located on some servers.
 * Now using config's default language as debug language (used when a locale file is corrupted) instead of EN.
 
-## 1.1.0
+## 1.1.0 (Bukkit/Spigot 1.8.1)
 * Added multilang support
 * Added /zh settings command
 * Added /zh settings language sub-command
