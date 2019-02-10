@@ -1,7 +1,7 @@
 # Commands
 
 ### How to read command usages ?
-Let's take the command `/zh give (-i horseID) (-p) playerName` for example, this syntax means that you **have to** provide a player name, but using the `-p` flag identifier and providing the `-i horseID` flag is **optional** (It however gives you better control on the command).  \
+Let's take the command usage `/zh give (-i horseID) (-p) playerName` for example. This syntax means that you **have to** provide a player name, but using the `-p` flag identifier and providing the `-i horseID` flag is **optional** (It however gives you better control on the command).  \
 In other words, ZHorse will be happy with `/zh give Z3dd7` as a command instance (Give the horse you are mounting to Z3dd7) but will also accept `/zh give -i 5 -p Z3dd7` (Give your 5th horse to Z3dd7).  \
 Take a look at the [Command page](https://github.com/Xibalba/ZHorse/wiki/Commands) to learn how to master ZHorse commands.
 
