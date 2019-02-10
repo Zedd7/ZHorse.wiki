@@ -2,7 +2,7 @@
 
 ### How to read command usages ?
 Let's take the command usage `/zh give (-i horseID) (-p) playerName` for example. This syntax means that you **have to** provide a player name, but using the `-p` flag identifier and providing the `-i horseID` flag is **optional** (It however gives you better control on the command).  \
-In other words, ZHorse will be happy with `/zh give Z3dd7` as a command instance (Give the horse you are mounting to Z3dd7) but will also accept `/zh give -i 5 -p Z3dd7` (Give your 5th horse to Z3dd7).  \
+In other words, ZHorse will be happy with `/zh give Zedd7` as a command instance (Give the horse you are mounting to Zedd7) but will also accept `/zh give -i 5 -p Zedd7` (Give your 5th horse to Zedd7).  \
 Take a look at the [Command page](https://github.com/Xibalba/ZHorse/wiki/Commands) to learn how to master ZHorse commands.
 
 ### What are the different modes of horse protection ?
@@ -26,7 +26,7 @@ Because locked horses cannot be mounted by potential buyers, one could wonder ho
 1. Unlock the horse and thus put it in `restricted` mode. As explained in the [protection modes tutorial](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks#what-are-the-different-modes-of-horse-protection-), players will be able to try the horse before buying it but won't be able to open its inventory. To prevent them from stealing the horse, either bring it back with `/zh here` or `/zh stable`, or showcase him in a locked area.
 2. Keep the horse locked. Horse stats will be displayed to potential buyers when they attempt to mount it in the same fashion as `/zh info`. To buy the horse, they would then need to execute `/zh buy <horse name> -p <owner name>` as explained in the [advanced use of commands tutorial](https://github.com/Xibalba/ZHorse/wiki/Commands#advanced-use).
 
-### What does `/zh friend add Z3dd7` do ?
+### What does `/zh friend add Zedd7` do ?
 Having a player in your friends list will allow him to bypass control protections of your horse and consider it as `shared`, regardless of its actual status. It will however not bypass management protections.  \
 Thus, that player will be able to mount your horse, open its inventory and perform any control command such as `/zh here` or `/zh tp` on it. Management commands such as `/zh free` or `/zh sell` will still be blocked. 
 
