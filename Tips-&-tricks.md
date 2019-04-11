@@ -1,3 +1,12 @@
+# Index
+<!--ts-->
+   * [Commands](https://github.com/Zedd7/ZHorse/wiki/Tips-%26-tricks#commands)
+      * [How to read command usages ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-read-command-usages-)
+      * [What are the different modes of horse protection ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#what-are-the-different-modes-of-horse-protection-)
+      * [How to withdraw a horse from sale ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-withdraw-a-horse-from-sale-)
+   * WIP
+<!--te-->
+
 # Commands
 
 ### How to read command usages ?
