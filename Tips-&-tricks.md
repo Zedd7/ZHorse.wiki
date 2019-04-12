@@ -4,7 +4,22 @@
       * [How to read command usages ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-read-command-usages-)
       * [What are the different modes of horse protection ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#what-are-the-different-modes-of-horse-protection-)
       * [How to withdraw a horse from sale ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-withdraw-a-horse-from-sale-)
-   * WIP
+      * [How to sell a locked horse ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-sell-a-locked-horse-)
+      * [What does `/zh friend add <playername>` do ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#what-does-zh-friend-add-zedd7-do-)
+      * [How to use `/zh spawn` ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-use-zh-spawn-)
+   * [Administration](https://github.com/Zedd7/ZHorse/wiki/Tips-%26-tricks#administration)
+      * [How to protect horses against dragon breath ?]()
+      * [How to get rid of claimed horses idling in the spawn or in the wild ?]()
+      * [How to use `/zh admin import` ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-use-zh-admin-import-)
+      * [How to upgrade from 1.5.2- to 1.6.0+ ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-upgrade-from-152--to-160-)
+      * [How to upgrade from 1.6.9 to 1.7.0+ ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-upgrade-from-169-to-170-)
+      * [How to create a custom localization file ?](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#how-to-create-a-custom-localization-file-)
+      * [Unexpected "limit reached" message](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#unexpected-limit-reached-message)
+      * [Horse teleportation bug](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#horse-teleportation-bug)
+      * [Horse teleportation blocked](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#horse-teleportation-blocked)
+      * [Unable to dismount a horse](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#unable-to-dismount-a-horse)
+      * [Mount-dismount loop](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#mount-dismount-loop)
+      * [Swiftness potion bug exploit](https://github.com/Zedd7/ZHorse/wiki/Tips-&-tricks#fluctuating-horse-speed-swiftness-potion-bug-exploit)
 <!--te-->
 
 # Commands
@@ -35,8 +50,8 @@ Because locked horses cannot be mounted by potential buyers, one could wonder ho
 1. Unlock the horse and thus put it in `restricted` mode. As explained in the [protection modes tutorial](https://github.com/Xibalba/ZHorse/wiki/Tips-&-tricks#what-are-the-different-modes-of-horse-protection-), players will be able to try the horse before buying it but won't be able to open its inventory. To prevent them from stealing the horse, either bring it back with `/zh here` or `/zh stable`, or showcase him in a locked area.
 2. Keep the horse locked. Horse stats will be displayed to potential buyers when they attempt to mount it in the same fashion as `/zh info`. To buy the horse, they would then need to execute `/zh buy <horse name> -p <owner name>` as explained in the [advanced use of commands tutorial](https://github.com/Xibalba/ZHorse/wiki/Commands#advanced-use).
 
-### What does `/zh friend add Zedd7` do ?
-Having a player in your friends list will allow him to bypass control protections of your horse and consider it as `shared`, regardless of its actual status. It will however not bypass management protections.  \
+### What does `/zh friend add <playername>` do ?
+Having a player in your friends list allows him to bypass control protections of your horse and consider the latter as `shared`, regardless of its actual status. However, it doesn't bypass management protections.  \
 Thus, that player will be able to mount your horse, open its inventory and perform any control command such as `/zh here` or `/zh tp` on it. Management commands such as `/zh free` or `/zh sell` will still be blocked. 
 
 ### How to use `/zh spawn` ?
@@ -122,7 +137,7 @@ Groups:
     permission: zh.group.fake
 ```
 
-## Incompatibility fixes :
+## Incompatibility fixes
 
 ### Horse teleportation bug
 If teleporting a horse using `/zh here` causes it to disappear, consider setting `Settings.use-old-teleport-method` to `true` in the config. It will switch the teleportation method to Bukkit's one.
