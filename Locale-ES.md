@@ -1,7 +1,7 @@
 This is the default content of `locale_ES.yml`, a locale file for the Spanish language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.7.1
+Version: 1.8.1
 
 # Translated by Abrahan
 
