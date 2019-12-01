@@ -1,6 +1,18 @@
+## 1.8.1 (Bukkit/Spigot/Paper 1.14.4)
+* Updated to Bukkit/Spigot/Paper 1.14.4.
+* Added tab auto-completer for commands and sub-commands.
+* Added update checker.
+* Added config option 'Settings.check-for-update'.
+* Added Polish localization file. (thanks to ozy_rys)
+* Added Chinese localization file. (thanks to GouLiGuoJiaNaive)
+* Fixed friendship lookup inverting the player and the owner.
+* Made horse name color and claims limit take default values for offline players.
+* Added comments in config.yml.
+* Fixed typos in config.yml.
+
 ## 1.8.0 (Bukkit/Spigot/Paper 1.13.2)
-* Updated for Spigot 1.13.2.
-* Updated for Vault 1.7.x.
+* Updated to Bukkit/Spigot/Paper 1.13.2.
+* Updated to Vault 1.7.x.
 * Made all database updates asynchronous.
 * Made all heavy-hitting features asynchronous (chunk monitoring, auto-stable).
 * Added /zh help to the list of commands executable from the console
