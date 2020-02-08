@@ -31,9 +31,9 @@ Take a look at the [Command page](https://github.com/Xibalba/ZHorse/wiki/Command
 
 ### What are the different modes of horse protection ?
 There are three security levels
-* `locked` (enable/disable with `/zh lock`) : No one, except friends, can mount the horse nor open its inventory.
-* `restricted` (default security level) : Everyone can mount the horse but only friends can open its inventory.
-* `shared` (enable/disable with `/zh share`) : Everybody can mount the horse and open its inventory.
+* `locked` (enable/disable with `/zh lock`): No one, except the owner and friends, can mount the horse nor edit its inventory.
+* `restricted` (default security level): Everyone can mount the horse but only the owner and friends can edit its inventory.
+* `shared` (enable/disable with `/zh share`): Everybody can mount the horse and edit its inventory.
 
 And one protection mode against damages :
 
