@@ -1,3 +1,6 @@
+## 1.8.2 (Bukkit/Spigot/Paper 1.16.1)
+* Updated to Bukkit/Spigot/Paper 1.16.1.
+
 ## 1.8.1 (Bukkit/Spigot/Paper 1.14.4)
 * Updated to Bukkit/Spigot/Paper 1.14.4.
 * Added tab auto-completer for commands and sub-commands.
