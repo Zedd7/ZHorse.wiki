@@ -1,7 +1,7 @@
 This is the default content of `locale_EN.yml`, a locale file for the English language that is automatically generated when ZHorse is (re)loaded and that the file is missing from the plugin folder.
 
 ```yaml
-Version: 1.8.1
+Version: 1.8.2
 
 # You can use any of the following color flag formats : "&4", <4>, <dark_red>, <DARKRED>.
 # You can rework any message in this file but DO NOT add/remove flags that are not color flags !
